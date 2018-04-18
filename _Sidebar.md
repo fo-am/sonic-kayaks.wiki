@@ -1,6 +1,6 @@
 ### Table of Contents
 
 - Sensors
-    - GPS
+    - [GPS](https://github.com/nebogeo/sonic-kayaks/wiki/GPS)
  - Hydrophone
  - Thermometer
