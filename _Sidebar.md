@@ -1,6 +1,6 @@
 ### Table of Contents
 
--Sensors
-    -GPS
+- Sensors
+    - GPS
  - Hydrophone
  - Thermometer
