@@ -5,4 +5,4 @@
     - Hydrophone
     - Thermometer
 - [Software](https://github.com/nebogeo/sonic-kayaks/wiki/Software)
-    -[GPS Driver](https://github.com/nebogeo/sonic-kayaks/wiki/GPS-Driver)
+    - [GPS Driver](https://github.com/nebogeo/sonic-kayaks/wiki/GPS-Driver)
