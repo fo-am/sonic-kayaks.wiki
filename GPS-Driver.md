@@ -1,6 +1,32 @@
+### About
+
 The GPS driver is written in Python 3. It deals with incoming data from the USB GPS device located at `/dev/ttyUSB*` on the Raspberry Pi. The script does the following: 
 * Forces the device into [NMEA](http://gpsworld.com/what-exactly-is-gps-nmea-data/) mode 
 * Sets the system date and time from the GPS device
 * Processes and logs the relevant information if a FIX (position) is found, or records a NOFIX if no position is read
 * Deals with dropouts in data feed and unplugging/replugging of hardware
 * Pipes lat/lon information to a `fifo pipe` for downstream processing linked with the audio software 
+
+### Data format
+
+Data is logged in a text file with comma separated values. Data headers are:
+
+`date,time,latitude,longitude,altitude,num_sats,hdop,qi,code`
+
+date: YYYY:MM:DD
+
+time: HH:MM:SS
+
+latitude:
+
+longitude:
+
+altitude: altitude (m)
+
+num_sats: number of satellites fixed
+
+hdop: horizontal dilution of precision
+
+qi: quality indicator
+
+code: is there a FIX or NOFIX?
