@@ -4,4 +4,5 @@
     - [GPS](https://github.com/nebogeo/sonic-kayaks/wiki/GPS)
     - Hydrophone
     - Thermometer
-- [Software](https://github.com/nebogeo/sonic-kayaks/wiki/GPS Driver)
+- [Software]
+    -[GPS Driver]((https://github.com/nebogeo/sonic-kayaks/wiki/GPS Driver)
