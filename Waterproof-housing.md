@@ -1,10 +1,14 @@
 ### Enclosure
 
-The Bopla Bocube B 221309 was chosen as the main enclosure for the electronics for the following reasons:
+The Bopla Bocube B 221309 is used as the enclosure for the electronics comprising the Sonic Kayak system. It's dimensions are L125 mm x W231 mm x H90 mm. It was chosen for the following reasons:
 
 * Easy to open (only a flat-head screwdriver required to prise open two clips on top of the box).
 * Perspex lid option available, allowing users to view electronics inside the box.
 * IP66/68 rated, meaning it is resistant to full submersion of up to 1.5m of water for up to 30 minutes.
 
 ### Cable Glands
+
+Cable glands are used for waterproof cable installations. They allows cables to pass through a once impermeable surface, whilst keeping the point of cable entry/exit waterproof. In this case, it allows for electronics inside the waterproof housing to be connected to devices outside (e.g. the hydrophone), whilst remaining protected from water ingress. 
+
+
 
