@@ -1,7 +1,7 @@
 ### Table of Contents
 
 - [Hardware](https://github.com/nebogeo/sonic-kayaks/wiki/Hardware)
-    - [Waterproof housing]()
+    - [Waterproof housing](https://github.com/nebogeo/sonic-kayaks/wiki/Waterproof-housing)
     - [Sensors](https://github.com/nebogeo/sonic-kayaks/wiki/Sensors)
         - [GPS](https://github.com/nebogeo/sonic-kayaks/wiki/GPS)
         - Hydrophone
