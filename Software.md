@@ -9,6 +9,18 @@ Running on a Raspberry Pi 2.
 * Python 2 and Python 3 are required. Currently Python `2.7.9` and `3.4.2` are installed.
 * The following modules are required: `csv, datetime, geojson, glob, os, subprocess, time`
 
+#### LUA
+
+???
+
+#### OSC
+
+???
+
+#### Puredata
+
+???
+
 
 #### Notes
 
