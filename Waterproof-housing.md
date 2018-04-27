@@ -8,7 +8,12 @@ The Bopla Bocube B 221309 is used as the enclosure for the electronics comprisin
 
 ### Cable Glands
 
-Cable glands are used for waterproof cable installations. They allows cables to pass through a once impermeable surface, whilst keeping the point of cable entry/exit waterproof. In this case, it allows for electronics inside the waterproof housing to be connected to devices outside (e.g. the hydrophone), whilst remaining protected from water ingress. 
+Cable glands are used for waterproof cable installations. They allows cables to pass through a once impermeable surface, whilst keeping the point of cable entry/exit waterproof. In this case, it allows for electronics inside the waterproof housing to be connected to devices outside (e.g. the hydrophone), whilst remaining protected from water ingress.
+
+Two types of cable gland were used. 
+
+1) Index Marine DR1 (replacing the screws with M4x16 cap head bolts, nuts and washers)
+2) Index Marine DG20 (replacing the screws with M4x15 cap head bolts, nuts and washers) 
 
 
 
