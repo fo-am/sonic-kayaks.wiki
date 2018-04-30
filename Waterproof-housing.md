@@ -13,7 +13,15 @@ Cable glands are used for waterproof cable installations. They allows cables to 
 Two types of cable gland were used (both IP68 rated and allow the user to drill holes of desired sizes in rubber seal). 
 
 1) Index Marine DR1 (replacing the screws with M4x16 cap head bolts, nuts and washers)
-2) Index Marine DG20 (replacing the screws with M4x15 cap head bolts, nuts and washers) 
+2) Index Marine DG20 (replacing the screws with M4x16 cap head bolts, nuts and washers) 
+
+### Side hooks
+
+A side hook was attached with two bolts on either side of the box. These are used to attach the speakers and securing straps once on board the kayak. 
+
+### Sealant
+
+* A dab of silicon sealant was placed in the bolt recesses on the cable glands and also on the bolts used for the two side hooks.
 
 
 
