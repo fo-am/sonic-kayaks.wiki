@@ -13,7 +13,10 @@ Cable glands are used for waterproof cable installations. They allows cables to 
 Two types of cable gland were used (both IP68 rated and allow the user to drill holes of desired sizes in rubber seal). 
 
 1) Index Marine DR1 (replacing the screws with M4x16 cap head bolts, nuts and washers)
-2) Index Marine DG20 (replacing the screws with M4x16 cap head bolts, nuts and washers) 
+2) Index Marine DG20 (replacing the screws with M4x16 cap head bolts, nuts and washers)
+
+<img src="https://github.com/nebogeo/sonic-kayaks/blob/master/pictures/hardware/dg_20_gland_1.jpg" width="290" height="250"> <img src="https://github.com/nebogeo/sonic-kayaks/blob/master/pictures/hardware/dg_20_gland_2.jpg" width="160" height="250">
+
 
 ### Side hooks
 
