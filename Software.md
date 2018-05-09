@@ -2,7 +2,7 @@
 
 #### Raspbian 8.0 (jessie) 
 
-Running on a Raspberry Pi 2. 
+Running on a Raspberry Pi 2 + 3. 
 
 #### Python 
 
