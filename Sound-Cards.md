@@ -4,7 +4,8 @@ Three USB sound cards have been used on the project. They are all the same desig
 
 Using a [white noise generating website](https://simplynoise.com/), a sound sample was recorded with each sound card with Audcacity and analysed in Matlab by Jo Garrett. 
 
-![](https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/sound_card_testing.jpg)
+<img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/sound_card_testing.jpg" width="400" height="300">
+
 
 ##### Matlab code
 ```
