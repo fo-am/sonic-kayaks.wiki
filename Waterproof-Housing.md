@@ -24,7 +24,7 @@ A side hook was attached with two bolts on either side of the box. These are use
 
 ### Sealant
 
-* A dab of silicon sealant was placed in the bolt recesses on the cable glands and also on the bolts used for the two side hooks.
+A dab of silicon sealant was placed in the bolt recesses on the cable glands and also on the bolts used for the two side hooks.
 
 
 
