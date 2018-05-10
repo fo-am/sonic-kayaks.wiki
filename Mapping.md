@@ -1,0 +1,1 @@
+Various processing pipelines and conversions need to take place before the data collected from the sensors on board the sonic kayak can be visualised on a map. This section describes what a variety of scripts do to help make this happen. 
