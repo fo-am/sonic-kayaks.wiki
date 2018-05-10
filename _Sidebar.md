@@ -9,3 +9,4 @@
 - [Software](https://github.com/nebogeo/sonic-kayaks/wiki/Software)
     - [GPS Driver](https://github.com/nebogeo/sonic-kayaks/wiki/GPS-Driver)
     - [Thermometer Driver](https://github.com/nebogeo/sonic-kayaks/wiki/Thermometer-Driver)
+- [todo](https://github.com/fo-am/sonic-kayaks/wiki/todo-list)
