@@ -4,11 +4,12 @@ Processing takes place on both the Raspberry Pi and other locations (i.e. a serv
 
 #### Raspbian 8.0 (jessie) 
 
-Running on a Raspberry Pi 2 + 3. 
+* Running on a Raspberry Pi 2 + 3
+* System image can be copied from one card to another
 
 #### Python 
 
-* Python 2 and Python 3 are required. Currently Python `2.7.9` and `3.4.2` are installed.
+* Python 2 and Python 3 are required. Currently Python `2.7.9` and `3.4.2` are installed
 * The following modules are required: `csv, datetime, geojson, glob, numpy, os, scipy, subprocess, time`
 
 #### LUA
@@ -26,6 +27,6 @@ Running on a Raspberry Pi 2 + 3.
 
 #### Notes
 
-`geojson` was installed with `sudo pip3 install geojson`. (on the pi)
+`geojson` was installed with `sudo pip3 install geojson` (on the pi)
 
-`pandas` was installed with `sudo pip3 install pandas==0.19`. (on the pi)
+`pandas` was installed with `sudo pip3 install pandas==0.19` (on the pi)
