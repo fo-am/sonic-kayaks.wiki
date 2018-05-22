@@ -9,7 +9,7 @@ The GPS driver is written in Python 3. It deals with incoming data from the USB 
 
 ### Data format
 
-Data is logged in a text file with comma separated values. Data headers are:
+Data is logged in a text file (`adv_gps.log`) with comma separated values. Data headers are:
 
 `date,time,latitude,longitude,altitude,num_sats,hdop,qi,code`
 
