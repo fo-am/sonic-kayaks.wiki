@@ -26,6 +26,6 @@ Running on a Raspberry Pi 2 + 3.
 
 #### Notes
 
-`geojson` was installed with `sudo pip3 install geojson`. 
+`geojson` was installed with `sudo pip3 install geojson`. (on the pi)
 
-`pandas` was installed with `sudo pip3 install pandas==0.19`.
+`pandas` was installed with `sudo pip3 install pandas==0.19`. (on the pi)
