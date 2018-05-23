@@ -11,5 +11,5 @@
     - [Thermometer Driver](https://github.com/nebogeo/sonic-kayaks/wiki/Thermometer-Driver)
     - [Mapping](https://github.com/fo-am/sonic-kayaks/wiki/Mapping)
         - [hydrophone_processing.py](https://github.com/fo-am/sonic-kayaks/wiki/hydrophone_processing.py)
-        - [foi_to_geojson.py](https://github.com/fo-am/sonic-kayaks/wiki/foi_to_geojson.py)
+        - [foi_geojson_creator.py](https://github.com/fo-am/sonic-kayaks/wiki/foi_geojson_creator.py)
 - [todo](https://github.com/fo-am/sonic-kayaks/wiki/todo-list)
