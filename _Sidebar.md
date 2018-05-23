@@ -4,7 +4,7 @@
     - [Sensors](https://github.com/nebogeo/sonic-kayaks/wiki/Sensors)
         - [GPS](https://github.com/nebogeo/sonic-kayaks/wiki/GPS)
         - [Hydrophone](https://github.com/fo-am/sonic-kayaks/wiki/Hydrophone)
-        - Thermometer
+        - [Thermometer](https://github.com/fo-am/sonic-kayaks/wiki/Thermometer)
     - [Sound Cards](https://github.com/fo-am/sonic-kayaks/wiki/Sound-Cards)
 - [Software](https://github.com/nebogeo/sonic-kayaks/wiki/Software)
     - [GPS Driver](https://github.com/nebogeo/sonic-kayaks/wiki/GPS-Driver)
