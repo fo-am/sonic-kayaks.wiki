@@ -9,7 +9,7 @@ The GPS driver is written in Python 3. It deals with incoming data from the USB 
 
 ### Data format
 
-Data is logged in a text file (`adv_gps.log`) with comma separated values. Data headers are:
+Data is logged in a text file - `adv_gps.log` with comma separated values. Data headers are:
 
 `date,time,latitude,longitude,altitude,num_sats,hdop,qi,code`
 
@@ -17,11 +17,11 @@ date: YYYY:MM:DD
 
 time: HH:MM:SS
 
-latitude:
+latitude: in decimal degrees
 
-longitude:
+longitude: in decimal degrees
 
-altitude: altitude (m)
+altitude: in meters
 
 num_sats: number of satellites fixed
 
@@ -29,4 +29,4 @@ hdop: horizontal dilution of precision
 
 qi: quality indicator
 
-code: is there a FIX or NOFIX?
+code: indicates if there is a FIX or NOFIX
