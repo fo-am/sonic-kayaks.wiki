@@ -9,4 +9,4 @@ This script takes raw GPS and temperature logs, matches them up and outputs a Ge
 
 ## Output
 
-* `temp_test1`.geojson` -  a GeoJSON layer with lat/lon positions and date/time/temperature information.
+* `temp_points.geojson` -  a GeoJSON layer with lat/lon positions and date/time/temperature information.
