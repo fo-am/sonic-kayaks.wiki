@@ -5,7 +5,7 @@ The GPS driver is written in Python 3. It deals with incoming data from the USB 
 * Sets the system date and time from the GPS device
 * Processes and logs the relevant information if a FIX (position) is found, or records a NOFIX if no position is read
 * Deals with dropouts in data feed and unplugging/replugging of hardware
-* Pipes lat/lon information to a `fifo pipe` for downstream processing linked with the audio software 
+* Pipes lat/lon information to a `fifo pipe` for downstream processing linked with the audio software. Different sounds are played to indicate FIX/NOFIX statuses.  
 
 ### Data format
 
