@@ -1,8 +1,8 @@
 ### Table of Contents
 - [Hardware](https://github.com/nebogeo/sonic-kayaks/wiki/Hardware)
     - [Waterproof Housing](https://github.com/fo-am/sonic-kayaks/wiki/Waterproof-Housing)
+    - [Raspberry Pi](https://github.com/fo-am/sonic-kayaks/wiki/Raspberry-Pi)
     - [USB Sticks](https://github.com/fo-am/sonic-kayaks/wiki/USB-Sticks)
-
     - [Sensors](https://github.com/fo-am/sonic-kayaks/wiki/Sensors)
         - [GPS](https://github.com/fo-am/sonic-kayaks/wiki/GPS)
         - [Hydrophone](https://github.com/fo-am/sonic-kayaks/wiki/Hydrophone)
