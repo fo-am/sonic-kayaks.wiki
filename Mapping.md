@@ -1,3 +1,3 @@
 Various processing pipelines and conversions need to take place before the data collected from the sensors on board the sonic kayak can be visualised on a map. This section describes what a variety of scripts do to help make this happen. 
 
-The end result of this processing is to produce [GeoJSON](http://geojson.org/) files that can be readily used in a web mapping service such as [leaflet](https://leafletjs.com/). 
+The end result of this processing is to produce [GeoJSON](http://geojson.org/) files that can be readily used in a web mapping service such as [Leaflet](https://leafletjs.com/). 
