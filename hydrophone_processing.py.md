@@ -10,4 +10,4 @@ A script that converts raw hydrophone data into a textfile showing decibels leve
 
 ## Outputs
 
-* `foi.txt` where each row in a second in time with a decibel measurement and each column is a frequency range of interest
+* `foi.txt` where each row is a second in time with a decibel measurement and each column is a frequency range of interest
