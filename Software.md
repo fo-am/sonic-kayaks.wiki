@@ -10,7 +10,7 @@ Processing takes place on both the Raspberry Pi and other locations (i.e. a serv
 #### Python 
 
 * Python 2 and Python 3 are required. Currently Python `2.7.9` and `3.4.2` are installed on the Pi. All processing scripts for mapping purposes are written in Python 3. 
-* The following modules are required throughout the software: `csv, datetime, geojson, glob, numpy, os, scipy, subprocess, time`
+* The following modules are required throughout the software: `csv, datetime, geojson, glob, numpy, os, pandas, scipy, subprocess, time`
 
 ###### Notes
 
