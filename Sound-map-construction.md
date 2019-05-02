@@ -1,4 +1,4 @@
-# Guidelines on creating maps useable with the sonic kayak system.
+# Guidelines on creating maps useable with the sonic kayak system
 
 1) Point browser to - sonicmap.fo.am
 2) Log in with user/password
