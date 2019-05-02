@@ -1,6 +1,6 @@
 # Guidelines on creating maps useable with the sonic kayak system
 
-1) Point browser to - [sonicmap.fo.am](sonicmap.fo.am)
+1) Point browser to - [sonicmap.fo.am](http://sonicmap.fo.am)
 2) Log in with user/password
 3) Use draw polygon tools on left hand side to create polygons on map.
 4) Once completed, save them with a name - the same name as sound file. 
