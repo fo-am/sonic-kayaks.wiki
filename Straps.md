@@ -15,7 +15,7 @@ Tension lock x 3 = £3
 Thread x 1 = £4
 TOTAL COST = approximately £30
 
-You will need to either use a sewing machine to stitch these, or sew by hand:
+You will need to either use a sewing machine to stitch these, or sew by hand. To stop the ends of the webbing from fraying, run a lit match along the cut edge to melt the fibres together.
 
 Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="326" height="245"> 
 
