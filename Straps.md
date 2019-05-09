@@ -21,4 +21,4 @@ Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/ha
 
 Piece 2: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162237.jpg" width="326" height="245">
 
-Piece 1 and 2 together: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162109.jpg" width="245" height="326" class="rotate">
+Piece 1 and 2 together: <img class="rotate" src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162109.jpg" width="245" height="326">
