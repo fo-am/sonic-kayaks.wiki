@@ -17,8 +17,8 @@ TOTAL COST = approximately £30
 
 You will need to either use a sewing machine to stitch these, or sew by hand:
 
-Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="290" height="250"> 
+Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="326" height="245"> 
 
-Piece 2: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162237.jpg" width="160" height="250">
+Piece 2: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162237.jpg" width="326" height="245">
 
-Piece 1 and 2 together: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162109.jpg" width="160" height="250">
+Piece 1 and 2 together: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162109.jpg" width="245" height="326">
