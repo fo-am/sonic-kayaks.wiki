@@ -15,4 +15,10 @@ Tension lock x 3 = £3
 Thread x 1 = £4
 TOTAL COST = approximately £30
 
-You will need to either use a sewing machine to stitch these, or sew by hand, and they should look like this (image to follow)
+You will need to either use a sewing machine to stitch these, or sew by hand:
+
+Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="290" height="250"> 
+
+Piece 2: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162237.jpg" width="160" height="250">
+
+Piece 1 and 2 together: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162109.jpg" width="160" height="250">
