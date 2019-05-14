@@ -1,8 +1,15 @@
 Global Positioning System (GPS) data is a vital component of the data collected with the sonic kayak. Latitudes and longitudes allow us to position data captured with the other sensors in space. 
 
 ### Hardware
+Currently, the Sonic Kayaks setup uses a UBLOX NEO-M8N GPS+Compass (designed for use with Pixhawk autopilots - with Hirose connectors). 
 
-Currently, the Sonic Kayaks setup uses BU-353S4 USB powered GPS modules to collect location data. 
+_Previously, a BU-353S4 USB powered GPS module was used to collect location data._
+
+#### Modifying connections 
+
+The GPS is connected to the Raspberry PI through a Serial UART connection. This means that the connectors need to be changed to 'servo' style pins so that they can be attached to the pins on the Raspberry Pi.
+
+To do this, the existing connector was snipped off, the wires striped back and crimped with new connectors. Once all 4 connectors have been crimped, they can be pushed into a plastic 4x1 plug [red/black/yellow green] to plug into pins 4,6,8 & 10. These are 5V power, ground, UART Tx and UART Rx. **Note that the GPS Rx goes to RPi Tx and vice versa**.  
 
 ### Switching to NMEA mode
 
@@ -22,3 +29,5 @@ Try performing a 'cold start' on the device. This can be issued through the free
 ### Useful info
 
 http://usglobalsat.com/store/gpsfacts/bu353s4_gps_facts.html
+
+
