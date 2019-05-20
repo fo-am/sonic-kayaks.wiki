@@ -1,6 +1,11 @@
 ### Enclosure
 
-The Bopla Bocube B 221309 is used as the enclosure for the electronics comprising the Sonic Kayak system. It's dimensions are L125 mm x W231 mm x H90 mm. It was chosen for the following reasons:
+Two types of enclosures are currently being used:
+
+- The Bopla Bocube 96025234 (231 x 125 x 90mm) 
+- The Bopla Bocube 96026334 (271 x 170 x 90mm)   
+
+They were chosen for the following reasons:
 
 * Easy to open (only a flat-head screwdriver required to prise open two clips on top of the box).
 * Perspex lid option available, allowing users to view electronics inside the box.
