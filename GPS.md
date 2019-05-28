@@ -22,7 +22,6 @@ Some changes need to be made on the RPi in order to allow UART Serial connection
 5) Use `cat /dev/ttyS0` to look at incoming data stream in NMEA mode.
 6) Optionally run `stty -F /dev/ttyS0 -echo` to disable mangled strings incoming (although this isn't required for the GPS python scripts to work. 
 
-
 ***
  
 ### Notes for BU-353S4 USB GPS Module
@@ -48,5 +47,7 @@ Try performing a 'cold start' on the device. This can be issued through the free
 http://usglobalsat.com/store/gpsfacts/bu353s4_gps_facts.html
 
 https://medium.com/@DefCon_007/using-a-gps-module-neo-7m-with-raspberry-pi-3-45100bc0bb41
+
+https://wiki.dragino.com/index.php?title=Getting_GPS_to_work_on_Raspberry_Pi_3_Model_B
 
 
