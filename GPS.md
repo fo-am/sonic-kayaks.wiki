@@ -50,4 +50,6 @@ https://medium.com/@DefCon_007/using-a-gps-module-neo-7m-with-raspberry-pi-3-451
 
 https://wiki.dragino.com/index.php?title=Getting_GPS_to_work_on_Raspberry_Pi_3_Model_B
 
+https://freematics.com/forum/viewtopic.php?t=1759
+
 
