@@ -13,7 +13,7 @@ To do this, the existing connector was snipped off, the wires striped back and c
 
 ### Software
 
-Some changes needto be made on the RPi in order to allow UART Serial connections.
+Some changes need to be made on the RPi in order to allow UART Serial connections.
 
 1) Run `sudo raspi-config` to enter configurations settings for the RPi.
 2) In 'Interfacing Options', select 'Serial' and say 'No' to shell connections and 'Yes' to hardware connections. 
