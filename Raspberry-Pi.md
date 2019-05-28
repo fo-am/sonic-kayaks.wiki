@@ -12,9 +12,10 @@ Backups of the micro SD cards used with the Raspberry Pi can be made with native
 4) Physically remove the SD card from the machine and see which devices disappear.
 5) Re-insert the SD card into the machine (unmount) - confirming the name of the drive that appears.
 6) Run `sudo dd if=/dev/mmcblk0 of=sonic_kayak_19_05_28.img bs=5M`. Where `if` is the input file, `of` is the output file and `bs` is the bytesize for transfer. 
+7) Optionally run `gzip sonic_kayak_19_05_28.img` to store in a compressed format. 
 
 ### Underclocking
 
-To reduce the power draw of the Pi, the CPU can be underclocked. This also reduces the ammount of heat produced (the system gets hot in the waterproof housing when in operation. Underclocking can be achieved with...
+To reduce the power draw of the Pi, the CPU can be underclocked. This also reduces the amount of heat produced (the system gets hot in the waterproof housing when in operation. Underclocking can be achieved with...
 
 `???`
