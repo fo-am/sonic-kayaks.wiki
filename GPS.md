@@ -22,7 +22,8 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 3) Once the reciever is connected to the USB cable, open the u-center software.
 4) Set the connection to the correct COM port (pointing to the USB device) and set the baud rate to 9600. Now click connect.
 5) Ideally be outside whilst doing this or have the receiver near a window so that some satellites can be seen.
-6) Use        
+6) Use View -> Text Console to see the incoming NMEA data from the receiver. If messages are incoming then this is confirmation that the wiring PWR/GND/Rx wiring is good. 
+7) Next, open the View -> Messages window. This allows the user to send commands to the Receiver. Lots of configuration can be performed within these menus. To test that the Tx wiring is correct, navigate to           
 
 #### Changes to the RPi Operating System
 
