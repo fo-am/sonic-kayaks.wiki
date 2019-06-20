@@ -9,9 +9,22 @@ _Previously, a BU-353S4 USB powered GPS module was used to collect location data
 
 The GPS is connected to the RPi through a Serial UART connection. This means that the connectors need to be changed to 'servo' style pins so that they can be attached to the pins on the RPi.
 
-To do this, the existing connector was snipped off, the wires striped back and crimped with new connectors. Once all 4 connectors have been crimped, they can be pushed into a plastic 4x1 plug [red/black/yellow green] to plug into pins 4,6,8 & 10. These are 5V power, ground, UART Tx and UART Rx. **Note that the GPS Rx goes to RPi Tx and vice versa**.  
+To do this, the existing connector was snipped off, the wires stripped back and crimped with new connectors. Once all 4 connectors have been crimped, they can be pushed into a plastic 4x1 plug [red/black/yellow green] to plug into pins 4,6,8 & 10. These are 5V power, ground, UART Tx and UART Rx. Alternatively, cables can be soldered to header pins (we found that due to the thin wires, crimping sometimes didn't hold in place). **Note that the GPS Rx goes to RPi Tx and vice versa**.  
 
 ### Software
+
+#### Changes to the GNSS Device
+
+Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to receive positional information from more than one constellation of satellites. This increases the potential positional accuracy as more satellites can be utilised to resolve the position of the receiver. By default, this model is configured to work with GPS and GLONASS. However, it can also be modified to work with Galileo satellites.
+
+1) The [u-center](https://www.u-blox.com/en/product/u-center) software only runs on Windows operating systems and is the only possible way of configuring ublox GNSS receivers. Therefore one must find a way to connect the serial cables to the USB port on a laptop or PC running the software. 
+2) This can be done with a USB to serial cables such as the FTDI TTL-234X-5V-WE, which has a USB 2.0 connector at one end, and 6 bare cables at the other. Four of these cables match the cables found on the ublox reciever and should be connected as follows: PWR->PWR GND->GND RX->TX TX-RX. Header pins can be crimped onto these cables or soldered as preferred. 
+3) Once the reciever is connected to the USB cable, open the u-center software.
+4) Set the connection to the correct COM port (pointing to the USB device) and set the baud rate to 9600. Now click connect.
+5) Ideally be outside whilst doing this or have the receiver near a window so that some satellites can be seen.
+6) Use        
+
+#### Changes to the RPi Operating System
 
 Some changes need to be made on the RPi in order to allow UART Serial connections.
 
@@ -51,5 +64,7 @@ https://medium.com/@DefCon_007/using-a-gps-module-neo-7m-with-raspberry-pi-3-451
 https://wiki.dragino.com/index.php?title=Getting_GPS_to_work_on_Raspberry_Pi_3_Model_B
 
 https://freematics.com/forum/viewtopic.php?t=1759
+
+https://www.rocketryforum.com/threads/enabling-galileo-gps-on-u-blox-m8n.148088/
 
 
