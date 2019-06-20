@@ -14,6 +14,10 @@ Backups of the micro SD cards used with the Raspberry Pi can be made with native
 6) Run `sudo dd if=/dev/mmcblk0 of=sonic_kayak_19_05_28.img bs=5M`. Where `if` is the input file, `of` is the output file and `bs` is the bytesize for transfer. 
 7) Optionally run `gzip sonic_kayak_19_05_28.img` to store in a compressed format. 
 
+### Reversing the above process
+
+1) Run `sudo dd if=sonic_kayak_19_05_28.img of=/dev/mmbclk0 bs=5M`. 
+
 ### Underclocking
 
 To reduce the power draw of the Pi, the CPU can be underclocked. This also reduces the amount of heat produced (the system gets hot in the waterproof housing when in operation. Underclocking can be achieved with...
