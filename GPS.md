@@ -13,17 +13,22 @@ To do this, the existing connector was snipped off, the wires stripped back and 
 
 ### Software
 
-#### Changes to the GNSS Device
+#### Changes to the GNSS Receiver
 
 Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to receive positional information from more than one constellation of satellites. This increases the potential positional accuracy as more satellites can be utilised to resolve the position of the receiver. By default, this model is configured to work with GPS and GLONASS. However, it can also be modified to work with Galileo satellites.
 
 1) The [u-center](https://www.u-blox.com/en/product/u-center) software only runs on Windows operating systems and is the only possible way of configuring ublox GNSS receivers. Therefore one must find a way to connect the serial cables to the USB port on a laptop or PC running the software. 
 2) This can be done with a USB to serial cables such as the FTDI TTL-234X-5V-WE, which has a USB 2.0 connector at one end, and 6 bare cables at the other. Four of these cables match the cables found on the ublox reciever and should be connected as follows: PWR->PWR GND->GND RX->TX TX->RX. Header pins can be crimped onto these cables or soldered as preferred. 
-3) Once the reciever is connected to the USB cable, open the u-center software.
+3) Once the receiver is connected to the USB cable, open the u-center software.
 4) Set the connection to the correct COM port (pointing to the USB device) and set the baud rate to 9600. Now click connect.
 5) Ideally be outside whilst doing this or have the receiver near a window so that some satellites can be seen.
 6) Use View -> Text Console to see the incoming NMEA data from the receiver. If messages are incoming then this is confirmation that the wiring PWR/GND/Rx wiring is good. 
-7) Next, open the View -> Messages window. This allows the user to send commands to the Receiver. Lots of configuration can be performed within these menus. To test that the Tx wiring is correct, navigate to           
+7) Next, open the View -> Messages window. This allows the user to send commands to the Receiver. Lots of configuration can be performed within these menus. To test that the Tx wiring is correct, navigate to UBX-MON-VER and click 'Poll' to obtain this information. If the fields populate with the firmware version (i.e. 3.01) then the wiring is correct and you are able to send information to the receiver. 
+8) To enable Galileo satellites, remain in the Messages window and navigate to UBX-CFG-GNSS and tick the 'Enable' box for Galielo. Click the 'Send' button to action this change. 
+9) Next, navigate to UBX-CFG-NMEA and change the NMEA Mode to '4.1'. Again click the 'Send' button to action this. 
+10) Close the Messages window. You may be asked if you wish to save changes, say 'Yes' and on the following screen, ensure that 'Save current configuration' is selected and click 'Send'. 
+11) Leaving the reciever by a window or outside for a period of time (30mins-2hours?) should eventually result in the location of Galielo satellites. 
+12) Use the skyview plot on the main screen of u-centre to see which satellites are visible, and Galielo platforms will be labelled with a European flag.             
 
 #### Changes to the RPi Operating System
 
