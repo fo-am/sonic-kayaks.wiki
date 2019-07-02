@@ -1,5 +1,5 @@
 ### Table of Contents
-- [Guides]
+- Guides
     - [Bluetooth on Raspberry Pi](https://github.com/fo-am/sonic-kayaks/wiki/Configuring-Bluetooth-on-the-Raspberry-Pi)
 - [Hardware](https://github.com/nebogeo/sonic-kayaks/wiki/Hardware)
     - [Waterproof Housing](https://github.com/fo-am/sonic-kayaks/wiki/Waterproof-Housing)
