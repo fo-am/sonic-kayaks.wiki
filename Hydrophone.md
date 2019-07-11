@@ -1,3 +1,3 @@
 ## About
 
-make/model?
+DolphinEar DE-PRO balanced hydrophone
