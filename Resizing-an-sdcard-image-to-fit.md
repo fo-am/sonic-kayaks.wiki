@@ -7,7 +7,7 @@ Our original sdcard image size is printed out when copying:
     3038+1 records out
     15931539456 bytes (16 GB, 15 GiB) copied, 194.935 s, 81.7 MB/s
 
-Whereas the sdcard image in question only has 15624830976 bytes. (df total size in K / 1024)
+Whereas the cheap sdcard in question only has 15624830976 bytes. (df total size in K / 1024)
 
 **Remedy**
 
