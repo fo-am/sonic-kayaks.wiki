@@ -2,10 +2,10 @@ This is all [mostly detailed here](http://www.aoakley.com/articles/2015-10-09-re
 
 Our original sdcard image size is printed out when copying:
 
-'''sudo dd if=/dev/mmcblk0 of=kayak-newgps.img bs=5M
-3038+1 records in
-3038+1 records out
-15931539456 bytes (16 GB, 15 GiB) copied, 194.935 s, 81.7 MB/s'''
+    sudo dd if=/dev/mmcblk0 of=kayak-newgps.img bs=5M
+    3038+1 records in
+    3038+1 records out
+    15931539456 bytes (16 GB, 15 GiB) copied, 194.935 s, 81.7 MB/s
 
 Whereas the sdcard image in question only has 15624830976 bytes. (df total size in K / 1024)
 
