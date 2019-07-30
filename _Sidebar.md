@@ -1,6 +1,5 @@
 ### Table of Contents
 - Guides
-    - [Using the sonic mapping tool](https://github.com/fo-am/sonic-kayaks/wiki/Sonic-Mapping)
     - [Bluetooth on Raspberry Pi](https://github.com/fo-am/sonic-kayaks/wiki/Configuring-Bluetooth-on-the-Raspberry-Pi)
     - [Resizing-an-sdcard-image](https://github.com/fo-am/sonic-kayaks/wiki/Resizing-an-sdcard-image-to-fit)
 - [Hardware](https://github.com/nebogeo/sonic-kayaks/wiki/Hardware)
