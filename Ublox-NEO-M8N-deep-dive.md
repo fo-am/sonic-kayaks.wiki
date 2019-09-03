@@ -1,0 +1,51 @@
+Need to figure out why these all broke... two options I can think of:
+* they switched to binary mode
+* the baud rate changed on the NMEA messages 
+
+Either way, power cycling them did not work - but they were back to normal after a weekend of being switched off. I think this discounts some corruption to the internal eeprom config, as it would have stayed broke. 
+
+So - how to tweak them from Linux without the proprietary tool, and hopefully Raspbian - so we can write some scripts that reset them?
+
+* [ublox official low level docs](https://www.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_%28UBX-13003221%29_Public.pdf)
+
+#gpsctl
+
+Seems like you can use [gpsctl to send byte strings to the GPS receiver](https://portal.u-blox.com/s/question/0D52p00008HKDG6CAP/how-do-i-configure-a-ublox7-usb-gps-in-linux) - but the spec is massive and this is a confusing way to approach things....
+
+#ubxtool to the rescue?
+
+* [ubxtool](https://fossies.org/linux/gpsd/ubxtool)
+* [ubxtool manpage](https://www.mankier.com/1/ubxtool)
+
+This seems like it should be part of gps-clients package, but isn't. Luckily it's just a python script with minimal dependancies so it seems to run ok on Ubuntu - getting serial write timeouts on Pi via UART though.
+
+Let's try "Poll Enabled Constellations" from the manpage (on ubuntu laptop with gps plugged into USB):
+
+    $ ./ubxtool -p CFG-GNSS -f /dev/ttyUSB0 
+
+returns:
+
+    ubxtool: poll CFG-GNSS
+    sent:
+    UBX-CFG-GNSS:
+    Poll request
+    
+    UBX-CFG-GNSS:
+     msgVer 0  numTrkChHw 32 numTrkChUse 32 numConfigBlocks 7
+      gnssId 0 TrkCh  8 maxTrCh 16 reserved 0 Flags x01010001
+       GPS L1C/A enabled
+      gnssId 1 TrkCh  1 maxTrCh  3 reserved 0 Flags x01010001
+       SBAS L1C/A enabled
+      gnssId 2 TrkCh  4 maxTrCh  8 reserved 0 Flags x01010001
+       Galileo E1 enabled
+      gnssId 3 TrkCh  8 maxTrCh 16 reserved 0 Flags x01010000
+       BeiDou B1I 
+      gnssId 4 TrkCh  0 maxTrCh  8 reserved 0 Flags x03010000
+       IMES L1 
+      gnssId 5 TrkCh  0 maxTrCh  3 reserved 0 Flags x05010001
+       QZSS L1C/A enabled
+      gnssId 6 TrkCh  8 maxTrCh 14 reserved 0 Flags x01010001
+       GLONASS L1 enabled
+    
+    UBX-ACK-ACK:
+     ACK to Class x6 (CFG) ID x3e (GNSS)`
