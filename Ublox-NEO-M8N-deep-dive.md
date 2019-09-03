@@ -98,7 +98,8 @@ If we cat the GPS device now, it terminates the stream immediately - as it is pr
 
 Ah ok - so you set up your config, e.g:
 
-```$ ./ubxtool -d NMEA -f /dev/ttyUSB0
+```
+$ ./ubxtool -d NMEA -f /dev/ttyUSB0
 $ ./ubxtool -e BINARY -f /dev/ttyUSB0
 $ ./ubxtool -p SAVE -f /dev/ttyUSB0 
 ```
@@ -138,8 +139,8 @@ Q/�b>2�b噵b0�5j
 
 Not quite the same behavior but the byte sequences seem to have a similar pattern... lets try the reverse - turning off all binary messages:
 
-
-```$ ./ubxtool -e NMEA -f /dev/ttyUSB0
+```
+$ ./ubxtool -e NMEA -f /dev/ttyUSB0
 $ ./ubxtool -d BINARY -f /dev/ttyUSB0
 $ ./ubxtool -p SAVE -f /dev/ttyUSB0 
 ```
