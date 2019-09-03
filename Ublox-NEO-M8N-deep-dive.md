@@ -159,7 +159,7 @@ Not getting much on what these could mean - but reading up more on the UBX messa
 
 0x62 is 'b' in ascii - so all the "�b" bits are probably the headers of individual UBX messages.
 
-Caught a jRD (0x6a 0x52 0x44) in the wild! As the GPS was booting up - this was similar to when I saw it earlier today... it's in the middle of this dump:
+Wrote a python script to scan and search the UBX stream, left it running for a few hours and nothing - then finally caught a jRD (0x6a 0x52 0x44) in the wild! This happened as the GPS was booting up (similar to when I saw it earlier today) it's in the middle of this dump:
 
 ```
 0x6a 0x65 0xc5 0x89 0x62 0x8a 0x62 0x8a 0x9a 0x62 0x82 0x8a 0x62 0x9a 0x8a 0x62 0x8a 0x92 0xba 0x62 0x62 0x82 0x9a 
@@ -192,4 +192,4 @@ b��b���bb��b��b���bb��b��b���bb��b��
 i�i)	�b��b���bbºb��b���bb�R�*դD�*��*I�)	b��b��b���bb��b��b���bb��b��b���bb
 ```
 
-And crucially there are no 0xb5 0x62 headers anywhere here so these are not normal UBX packets... 
+And crucially there are no 0xb5 0x62 headers anywhere here so these do not seem to be usual UBX packets... 
