@@ -157,3 +157,4 @@ Not getting much on what these could mean - but reading up more on the UBX messa
 |-----------------------|---------------|------------|---------|---------|----------|
 | 0xb5 0x62             | 1 byte        | 1 byte     | 2 bytes | N bytes | 2 bytes  |
 
+0x62 is 'b' in ascii - so all the "�b" bits are probably the headers of individual UBX messages.
