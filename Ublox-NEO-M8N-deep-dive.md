@@ -5,7 +5,31 @@ Need to figure out why these all broke at once... two options I can think of bot
 
 Either way, power cycling them did not work - but they were back to normal after a weekend of being switched off. I think this discounts some corruption to the internal eeprom configuration, as it would have stayed broke. Perhaps some hot/cold reset thing - need to look into that.
 
-So - how to tweak them from Linux without the proprietary tool, and hopefully Raspbian - so we can write some scripts that reset them?
+Looking at normal messages I noticed this burst of binary mixed with the NMEA data:
+
+```��SH����*�Ib��b��b��b���bb��b��b���bb��b��b���b��b��b��b���bb�R�
+դ@�
+��*�i)SI
+            �S	�b��b��b��b���b��b��b��b���bb��bb���bb�R�դ��
+��*��)�i)Si���i�I�)ӓ���b��b���bb�R��j�D���ԕ))		��SjRD:uje�)b�b��b�R��jDD:�u�������	S�ʊ�r��b��r���j�D�ʊE�	�b��b��b
+9QMQQUM�=-���j��$GNRMC,090911.00,V,,,,,,,030919,,,N,V*1B
+
+^[[?62;c$GNVTG,,,,,,,,,N*2E
+
+$GNGGA,090911.00,,,,,0,04,5.44,,,,,,*49
+
+$GNGSA,A,1,16,10,20,21,,,,,,,,,10.12,5.44,8.53,1*3D
+
+$GNGSA,A,1,,,,,,,,,,,,,10.12,5.44,8.53,2*39
+
+$GNGSA,A,1,,,,,,,,,,,,,10.12,5.44,8.53,3*38
+
+$GPGSV,4,1,15,07,21,296,27,08,44,290,,10,45,120,29,11,07,256,,0*65
+```
+
+The chunk at the top looks very much like the screenshot of the crap coming out of the GPS on the Pi - so this indeed looks like UBX format binary was turned on.
+
+So - how to tweak the GPS unit from Linux without the proprietary tool, and hopefully Raspbian - so we can write some scripts that reset them?
 
 * [ublox official low level docs](https://www.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_%28UBX-13003221%29_Public.pdf)
 
@@ -70,27 +94,45 @@ Switch it to binary
 
 and a ton of other config...
 
-If we cat the GPS device, it terminates the stream immediately - as it will presumably most often send a byte sequence interpreted as end of file... However if we power cycle the GPS we get a burst of binary and then NMEA messages mixed in:
+If we cat the GPS device now, it terminates the stream immediately - as it is presumably sending a byte sequence interpreted as end of file...? This happens after any command sent... it seems the state is modified but needs saving as power cycling resets everything...
 
-```��SH����*�Ib��b��b��b���bb��b��b���bb��b��b���b��b��b��b���bb�R�
-դ@�
-��*�i)SI
-            �S	�b��b��b��b���b��b��b��b���bb��bb���bb�R�դ��
-��*��)�i)Si���i�I�)ӓ���b��b���bb�R��j�D���ԕ))		��SjRD:uje�)b�b��b�R��jDD:�u�������	S�ʊ�r��b��r���j�D�ʊE�	�b��b��b
-9QMQQUM�=-���j��$GNRMC,090911.00,V,,,,,,,030919,,,N,V*1B
+Ah ok - so you set up your config, e.g:
 
-^[[?62;c$GNVTG,,,,,,,,,N*2E
-
-$GNGGA,090911.00,,,,,0,04,5.44,,,,,,*49
-
-$GNGSA,A,1,16,10,20,21,,,,,,,,,10.12,5.44,8.53,1*3D
-
-$GNGSA,A,1,,,,,,,,,,,,,10.12,5.44,8.53,2*39
-
-$GNGSA,A,1,,,,,,,,,,,,,10.12,5.44,8.53,3*38
-
-$GPGSV,4,1,15,07,21,296,27,08,44,290,,10,45,120,29,11,07,256,,0*65
+```$ ./ubxtool -d NMEA -f /dev/ttyUSB0
+$ ./ubxtool -e BINARY -f /dev/ttyUSB0
+$ ./ubxtool -p SAVE -f /dev/ttyUSB0 
 ```
 
-The chunk at the top looks very much like the screenshot of the crap coming out of the GPS on the Pi - so this indeed looks like UBX format binary was turned on. Not sure why I can't turn off NMEA though to replicate the same situation.
+Turn off NMEA, turn on binary messages and save the config - power cycle then:
 
+```cat /dev/ttyUSB0 
+u�b�b9��b��b)�b�L�b0��Ji
+
+                                 �
+>*
+
+dave@flotsam:~/Downloads/gpsd-3.19$ cat /dev/ttyUSB0 
+vܵb�Ri
+      ���C
+�
+ �MK����\�����������bpVi
+                            ���C
+�ϵbXZi
+       ���C
+��bC��b���b��b�ii
+                      ���D
+	*�b�mi
+               ���D
+v�b0��qi
+
+           �
+>*
+
+dave@flotsam:~/Downloads/gpsd-3.19$ cat /dev/ttyUSB0 
+���b���b>��b����Y�����
+Q/�b>2�b噵b0�5j
+
+                   �
+```
+
+Not quite the same behavior but the byte sequences seem similar
