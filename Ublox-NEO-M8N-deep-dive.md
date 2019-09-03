@@ -55,8 +55,10 @@ Lets try breaking them in a similar manner...
 
 Switch it to binary
 
-$ ./ubxtool -e BINARY -f /dev/ttyUSB0 
-ubxtool: enable BINARY
+    $ ./ubxtool -e BINARY -f /dev/ttyUSB0 
+
+
+```ubxtool: enable BINARY
 sent:
 UBX-CFG-MSG:
  Rate set: Class x1 (NAV) ID x4 (DOP) Rate:1
@@ -256,4 +258,4 @@ UBX-NAV-DOP:
   hDOP 150 nDOP 86 eDOP 123
 
 UBX-NAV-TIMEGPS:
-  iTOW 205280000 fTOW -80547 week 2069 leapS 18 valid x7 tAcc 45
+  iTOW 205280000 fTOW -80547 week 2069 leapS 18 valid x7 tAcc 45```
