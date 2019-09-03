@@ -146,3 +146,8 @@ $ ./ubxtool -p SAVE -f /dev/ttyUSB0
 ```
 
 That seems to work, no longer any binary mixed in. We could do this to repair the GPS from a laptop during an event at least.
+
+## Detective work
+
+What are the binary messages we were getting that also appear sporadically with the mixed NMEA/binary data? It seemed that we were only getting these repeatedly and no NMEA at all. The string "jRD:" appears a lot in these, so must represent something we can look for - or rather the bytes in hexadecimal these characters represent: "6a 52 44 3a".
+
