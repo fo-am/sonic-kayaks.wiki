@@ -105,13 +105,14 @@ $ ./ubxtool -p SAVE -f /dev/ttyUSB0
 
 Turn off NMEA, turn on binary messages and save the config - power cycle then:
 
-```cat /dev/ttyUSB0 
+```
+cat /dev/ttyUSB0 
 u�b�b9��b��b)�b�L�b0��Ji
 
                                  �
 >*
 
-dave@flotsam:~/Downloads/gpsd-3.19$ cat /dev/ttyUSB0 
+$ cat /dev/ttyUSB0 
 vܵb�Ri
       ���C
 �
@@ -128,11 +129,13 @@ vܵb�Ri
            �
 >*
 
-dave@flotsam:~/Downloads/gpsd-3.19$ cat /dev/ttyUSB0 
+$ cat /dev/ttyUSB0 
 ���b���b>��b����Y�����
 Q/�b>2�b噵b0�5j
 
                    �
 ```
 
-Not quite the same behavior but the byte sequences seem similar
+Not quite the same behavior but the byte sequences seem to have a similar pattern... lets try the reverse - turning off all binary messages...
+
+That seems to work, no longer any binary mixed in...
