@@ -136,6 +136,12 @@ Q/�b>2�b噵b0�5j
                    �
 ```
 
-Not quite the same behavior but the byte sequences seem to have a similar pattern... lets try the reverse - turning off all binary messages...
+Not quite the same behavior but the byte sequences seem to have a similar pattern... lets try the reverse - turning off all binary messages:
 
-That seems to work, no longer any binary mixed in...
+
+```$ ./ubxtool -e NMEA -f /dev/ttyUSB0
+$ ./ubxtool -d BINARY -f /dev/ttyUSB0
+$ ./ubxtool -p SAVE -f /dev/ttyUSB0 
+```
+
+That seems to work, no longer any binary mixed in. We could do this to repair the GPS from a laptop during an event at least.
