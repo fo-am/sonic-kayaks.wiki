@@ -259,3 +259,27 @@ UBX-NAV-DOP:
 
 UBX-NAV-TIMEGPS:
   iTOW 205280000 fTOW -80547 week 2069 leapS 18 valid x7 tAcc 45```
+
+If we cat the GPS device, it terminates the stream immediately - as it will presumably most often send a byte sequence interpreted as end of file... However if we power cycle the GPS we get a burst of binary and then NMEA messages mixed in:
+
+```��SH����*�Ib��b��b��b���bb��b��b���bb��b��b���b��b��b��b���bb�R�
+դ@�
+��*�i)SI
+            �S	�b��b��b��b���b��b��b��b���bb��bb���bb�R�դ��
+��*��)�i)Si���i�I�)ӓ���b��b���bb�R��j�D���ԕ))		��SjRD:uje�)b�b��b�R��jDD:�u�������	S�ʊ�r��b��r���j�D�ʊE�	�b��b��b
+9QMQQUM�=-���j��$GNRMC,090911.00,V,,,,,,,030919,,,N,V*1B
+
+^[[?62;c$GNVTG,,,,,,,,,N*2E
+
+$GNGGA,090911.00,,,,,0,04,5.44,,,,,,*49
+
+$GNGSA,A,1,16,10,20,21,,,,,,,,,10.12,5.44,8.53,1*3D
+
+$GNGSA,A,1,,,,,,,,,,,,,10.12,5.44,8.53,2*39
+
+$GNGSA,A,1,,,,,,,,,,,,,10.12,5.44,8.53,3*38
+
+$GPGSV,4,1,15,07,21,296,27,08,44,290,,10,45,120,29,11,07,256,,0*65```
+
+The chunk at the top looks very much like the screenshot of the crap coming out of the GPS on the Pi - so this indeed looks like UBX format binary was turned on. Not sure why I can't turn off NMEA though.
+
