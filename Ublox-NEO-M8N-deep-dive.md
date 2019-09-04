@@ -1,4 +1,8 @@
-Need to figure out why these all broke at once... two options I can think of both based on corruption from unplugging the power repeatedly to get bluetooth working (which is another issue entirely):
+Running the sonic kayaks workshop last week the GPS on all boats stopped working at once. Although configured to only produce text readable NMEA messages they were all spouting this gibberish:
+
+![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/pictures/hardware/gpsfail.png)
+
+So we need to figure out why these all broke at once... two options I can think of both based on corruption from unplugging the power repeatedly to get bluetooth working (which is another issue entirely):
 
 * they switched to binary mode
 * the baud rate changed on the NMEA messages 
@@ -214,3 +218,5 @@ this one happened when binary mode was turned off!!!
 Ų���j�D���������	����brŊr���bZe
 ��5R":�u�*)SSS&	�S&&	�S&&Ɋ
 ```
+
+As these are not UBX packets I'm back to thinking this is just jibberish. As it is appearing just after startupaAnother idea is that this could be due to the battery slowly discharging. I've tried undervolting the whole system in controlled conditions, but no joy yet.
