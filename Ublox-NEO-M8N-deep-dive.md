@@ -219,4 +219,6 @@ this one happened when binary mode was turned off!!!
 ��5R":�u�*)SSS&	�S&&	�S&&Ɋ
 ```
 
-As these are not UBX packets I'm back to thinking this is just jibberish. As it is appearing just after startupaAnother idea is that this could be due to the battery slowly discharging. I've tried undervolting the whole system in controlled conditions, but no joy yet.
+As these are not UBX packets I'm back to thinking this is just jibberish. As it is appearing just after startup, another idea is that this could be due to the battery slowly discharging. I've tried undervolting the whole system in controlled conditions, but no joy yet on triggering this.
+
+Next step now we have collected some evidence, [ask on the forum](https://portal.u-blox.com/s/question/0D52p00008jNF3SCAW/possible-corrupted-data-from-ublox-neo-m8n).
