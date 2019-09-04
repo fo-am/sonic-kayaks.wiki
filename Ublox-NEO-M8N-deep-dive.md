@@ -1,4 +1,4 @@
-Running the sonic kayaks workshop last week the GPS on all boats stopped working at once. Although configured to only produce text readable NMEA messages they were all spouting this gibberish:
+Running the sonic kayaks workshop last week the GPS on all boats (running on Raspberry Pis) stopped working at once. Although configured to only produce text readable NMEA messages they were all spouting this gibberish:
 
 ![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/pictures/hardware/gpsfail.png)
 
