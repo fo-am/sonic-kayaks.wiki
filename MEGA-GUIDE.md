@@ -1,4 +1,14 @@
-# Sonic Kayak Manual
+# Sonic Kayak Components & Build Manual
+
+## Combinations of components
+
+The sonic kayak system can be built in several different ways. Some components are essential, while others are optional. Three combinations of components follow:
+
+1) A GPS-only system with no environmental sensors attached. This system requires a Raspberry Pi, USB stick, GPS unit, a bluetooth speaker and system housing.   
+
+2) A GPS and temperature sensor system. This system requires a Raspberry Pi, USB stick, GPS unit, two temperature sensors, a bluetooth speaker, system housing and a cable gland.  
+
+3) A GPS, temperature and hydrophone system. This is the most comprehensive system and requires a Raspberry Pi, USB stick, GPS unit, two temperature sensors, a hydrophone, a pre-amp, wired speakers, system housing and two cable glands. **[Note: hydrophone not yet configured to work with bluetooth speaker]**
 
 ## Components
 
@@ -12,25 +22,27 @@ Also, a user will require a paddle and any desired safety equipment such as buoy
 
 Some of the electrical components used in the Sonic Kayak system require protection from the elements, especially in the marine environment.
 
-The Bopla Bocube general purpose enclosure is a waterproof and dustproof plastic box used to house the electronics of the Sonic Kayak system. The box measures 271 x 170 x 90 mm and has a transparent lid that requires a flathead screwdriver to open.  
+The Bopla Bocube general purpose enclosure is a waterproof and dustproof plastic box used to house the electronics of the Sonic Kayak system. The box measures 271 x 170 x 90 mm and has a transparent lid (chosen so that components can be easily seen) that requires a flathead screwdriver to open.
+
+Deck eye plates with hooks [need to be attached](#fitting-deck-eye-plates) to the housing to allow for it to be secured to the kayak.  
 
 ### Cable Glands [optional]   
 
-Some sensors require cables to run from inside to outside the system housing, allowing contact with the marine environment, whilst keeping components inside the box dry. This can be achieved with cable glands.
+Some sensors require cables to run from inside to outside the system housing, allowing contact with the natural environment, whilst keeping components inside the box dry. This can be achieved with cable glands.
 
-An Index Marine DR1 gland can be attached to the side of the system housing. Holes of the required diameter can be drilled into the rubber, enabling a snug fit of the cable through the gland.
+An Index Marine DR1 gland can be attached to the side of the system housing. Holes of the required diameter can be drilled into the rubber part of the gland, enabling a snug fit of the cable through the gland.
 
-An Index Marine DG30 gland can be attached to the side of the system housing. One hole of the required diameter can be drilled into the rubber, and a vertical slit made with a craft knife (if required when the cable attachment is bigger than the cable).
+An Index Marine DG30 gland can be attached to the side of the system housing. One hole of the required diameter can be drilled into the rubber, and a vertical slit made with a craft knife (if required when the cable attachment is bigger than the cable). This gland is suitable for cables with connectors larger than the cable diameter.
 
 ### Electronics Frame
 
 To ensure that electronic components within the system housing are organised and at lower risk of interference with each other, a plywood frame *[LINK]* was custom designed. The components of the rig can be cut from plywood or similar materials with a laser cutter.
 
-The frame was designed to be easy to construct (no tools required), to make the system more visually appealing, and to keep the battery and GPS separate from other components.
+The frame was designed to be easy to construct (no tools required), to make the system more visually appealing, and mainly to keep the battery and GPS separate from other components.
 
 ### Raspberry Pi
 
-The Raspberry Pi is a single board computer that can communicate with a variety of external components. The Sonic Kayak system uses a Raspberry Pi 3B.
+The Raspberry Pi is a single board computer that can run software, record data and communicate with a variety of external components. The Sonic Kayak system uses a Raspberry Pi 3B.
 
 The operating system and associated software is stored on a micro SD card. This can be [backed up and copied from other Sonic Kayak Systems](#reading-and-writing-sonic-kayak-system-images).
 
@@ -38,29 +50,31 @@ Area specific sound files and logs are stored on a USB stick, which has been for
 
 ### Power Supply
 
-The Sonic Kayak system is powered by a small USB battery. An Anker Astro E1 5200mAh device is used (the electronics frame is designed to fit this model). A short (~15 cm) micro USB to USB cable is used to connect the battery to the Raspberry Pi.
+The Sonic Kayak system is powered by a small USB connected battery. An Anker Astro E1 5200mAh device is used (the electronics frame is designed to fit this model). A short (~15 cm) micro USB to USB cable is used to connect the battery to the Raspberry Pi.
 
 ### GPS Module
 
 Positional information is crucial to the Sonic Kayak system and therefore a reliable and accurate GPS unit is required. The ublox M8N chip (combined with a compass is used). This chip allows access to Galileo (the European network of positioning satellites) giving the possibility to connect to more satellites at a given time and in turn derive a more accurate position.
 
-Some changes to the wiring are required to make the unit compatible with the Raspberry Pi [LINK].
+To enable communication with the Galileo satellites, and to allow the sensor to communicate with the Raspberry Pi through a serial connection, some [modification to the wiring](#modifying-gps-sensor-wiring) and [software configuration](#configuring-m8n-sensor-with-ublox-software).
 
-To enable communication with the Galileo satellites, some [modification to the wiring](#modifying-gps-sensor-wiring) and [software configuration](#configuring-m8n-sensor-with-ublox-software).
+### Speaker
 
-### Temperature sensors
+The Ultimate Ears Megaboom 3 is a rugged, waterproof wireless bluetooth stereo speaker. It was chosen as it is designed to be resistant to the elements and should therefore fare well on a kayak on open water. Also, this means that fewer cables need to be used - ultimately reducing the risk of tangling and water ingress. It also has reasonable bass and maximum volume. The Raspberry Pi 3B has an onboard bluetooth sensor, and the speaker connects to it with [some configuration](#bluetooth-configuration).  
 
-Two Waterproof DS18B20 sensors are connected to an Arduino adapter. Both sensors are wired into one adapter, which is then wired into the Raspberry Pi.
+### Temperature sensors [optional]
 
-Modifications to make the sensors robust and to aid their positioning once in the water are required [LINK].
+Two Waterproof DS18B20 sensors can be connected to an Arduino adapter. Both sensors can be wired into one adapter, which is then wired into the Raspberry Pi.
 
-### Hydrophone
+If using these sensors, [modifications to make the sensors robust and to aid their positioning](#adding-protective-tubing-,-weights-and-floats) once in the water are required.
 
-A DolphinEar DE-PRO balanced hydrophone is used with the Sonic Kayak System. An additional cable gland is required if this sensor is added [LINK].
+### Hydrophone [optional]
 
-### Pre-amp
+A DolphinEar DE-PRO balanced hydrophone is used with the Sonic Kayak System. The [Index DG30 marine gland](cable-glands-[optional]) is required for the hydrophone.
 
-???
+### Pre-amp [optional]
+
+Currently a Tascam iXZ mic & guitar interface is used as a pre-amp. It is powered by 2 x AA batteries and requires wired speakers. It does not work with bluetooth.  
 
 ## Configuration & Modification Guides
 
@@ -84,11 +98,27 @@ The gland comes with ~4 mm screws for fitting to a surface. However, as the box 
 
 7) When drilling its easiest to clamp the gland down onto some scrap wood and drill through, or have someone hold the rubber and move it up and down the spinning drill bit. Drilling through rubber takes time and it will take several passes to create a hole of the desired size.
 
-8) At this stage, it is sensible to attach any modifications to the cables before feeding them through the gland. For example, for temperature sensors, protective tubing, weights and floats should be attached. Details of this can be found here [LINK].
+8) At this stage, it is sensible to attach any modifications to the cables before feeding them through the gland. For example, for temperature sensors, protective tubing, weights and floats should be attached. Details of this can be found [here](#adding-protective-tubing-,-weights-and-floats).
 
-9) Feed the cables through, using pliers if necessary, ensuring there is enough useable cable on the inside of the box to be attached to relevant components.  
+9) Attach the rubber gland to the box with the metal gasket, and use the holes in the rubber as a guide to drill holes in the side of the box. Once all holes are drilled, remove the rubber gland, and ensure that holes in the side of the box are the correct diameter for the incoming cables.
 
-10) Attach rubber gland and metal gasket to the plastic layer of the gland on the box with screws provided.
+10) Feed the cables through, using pliers if necessary, ensuring there is enough useable cable on the inside of the box to be attached to relevant components.  
+
+11) Attach rubber gland and metal gasket to the plastic layer of the gland on the box with screws provided.
+
+#### Fitting and Modifying the Index DG30 Marine Gland
+
+As with the D1 Marine Gland, it is recommended to replace the fixing screws with flathead bolts. Follow steps 1-5 of the [D1 guide](fitting-and-modifying-the-index-d1-marine-gland), then do the following:
+
+1) Drill a hole in the side of the box big enough so that the hydrophone connector can be passed through it (with a snug fit). This can be achieved by drilling multiple holes with a smaller drill bit and then using a dremel component to file/sand away the edges to make a circular hole.
+
+2) Freeze the gland and drill a hole in the centre of the rubber. Make sure the hole is no more than 1 mm bigger than the diameter of the cable.
+
+3) Use a scalpel or similar sharp knife to cut a vertical slit from the top outside edge of the gland to the hole in the middle.
+
+4) Feed the cable through the slit and hole, ensuring the hydrophone connector is fed through the inside of the box.
+
+5) Attach the rubber gland and metal gasket to the plastic layer of the gland on the box with the screws provided.
 
 #### Fitting Deck Eye Plates
 
@@ -123,6 +153,32 @@ The easiest way to set up the software on the Raspberry Pi is to copy an image o
 The process can be reversed. To copy an image from a laptop/PC onto an SD card:
 
 1) Run `sudo dd if=name_of_image.img of=/dev/mmbclk0 bs=5M`.
+
+#### Bluetooth configuration
+
+To enable sounds to be transmitted over a Bluetooth connection, the speaker needs to be paired with and connected to the Raspberry Pi. A few bits of software configurations are also required:
+
+1) Ensure that speaker firmware is up to date. For the Wonderboom speaker currently used, this involved connecting the speaker to a phone running the Ultimate Ears App.
+
+2) Whilst in the terminal on the Raspberry Pi (either directly or remotely with SSH), run `bluetoothctl` to initialise the Bluetooth control program.  
+
+3) Use `scan on` to see available devices.
+
+4) Enter Bluetooth speaker into pairing mode (For the Wonderboom speaker this is done by holding down the small dot button on top of the device).
+
+5) Remain in scanning mode and once the desired device and it's address appear use `pair` to pair devices. E.g. `pair E0:JF:93:3D:45`. Note that tabbed autocomplete can be used to print the full address in the console.
+
+6) Then use `connect E0:JF:93:3D:45`.
+
+7) Leave the `bluetoothctl` program with `exit`.
+
+8) Now navigate to the home directory of the sonic kayaks system and open `.asoundrc` for editing (e.g. with `nano .asoundrc`).
+
+9) Ensure that the address of the bluetooth speaker (as seen in `bluetoothctl`) is stated on line 5.
+
+10) Now navigate to `app-kayak/src/start_jack.sh` and open for editing.
+
+11) Repeat step 9.   
 
 ### Temperature sensors
 
@@ -166,7 +222,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 
 12) Use the skyview plot on the main screen of u-centre to see which satellites are visible, and Galielo platforms will be labelled with a European flag.
 
-## Ultimate Shopping List
+## Ultimate Shopping List [for system without hydrophone]
 
 1 x Sit on top kayak
 
@@ -174,7 +230,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 
 1 x Bopla bocube box
 
-1 x Index DR1 marine glands
+1 x Index DR1 marine gland
 
 4 x M4/16 flat cap allen head bolts, washers and nuts
 
@@ -207,3 +263,7 @@ Silicon sealant
 Various sized spanners
 
 Various sized crosshead screwdrivers
+
+Dremel and multiple drill bit and sanding/filing attachments.
+
+Electric drill and various sized drill bits (for drilling into plastic and rubber)
