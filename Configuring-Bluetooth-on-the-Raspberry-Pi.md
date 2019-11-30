@@ -9,6 +9,6 @@ A waterproof Bluetooth speaker is used with the sonic kayaks system. This means 
 7) Leave the `bluetoothctl` program with `exit`. 
 8) Now navigate to the home directory of the sonic kayaks system and open `.asoundrc` for editing (e.g. with `nano .asoundrc`). 
 9) Ensure that the address of the bluetooth speaker (as seen in `bluetoothctl`) is stated on line 5.
-10) Now navigate to `app-kayak/src/start_jack.sh` and open for editing.
+10) Now navigate to `app-kayak/audio_restarter/start_jack.sh` and open for editing.
 11) Repeat step 9.     
 
