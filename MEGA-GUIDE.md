@@ -318,7 +318,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * Ublox NEO-M8N GPS with compass - (https://www.unmannedtechshop.co.uk/product/ublox-neo-m8n-gps-with-compass)
 * Waterproof DS18B20 Temperature Sensor - (https://www.dx.com/p/waterproof-ds18b20-temperature-sensor-with-adapter-module-for-arduino-2068262?tc=GBP&ta=GB&gclid=CjwKCAjwqqrmBRAAEiwAdpDXtCF2JecZfpEUn2UkcFXpkkYrrMW-Ar_yfwG29KnPV91u_eRUA1mvIBoC2pwQAvD_BwE)
 * 4oz Fishing Weights - (https://www.gooutdoors.co.uk/15899120/fladen-aquapeado-weight-4oz-112g-2-pack-15899120)
-
+* Spherical cork floats - (https://www.decathlon.co.uk/sailing-floating-keyring-id_8362549.html?gclid=Cj0KCQiAiZPvBRDZARIsAORkq7ddC2TKmNbIydky0a3MnVzv9fOIYfNpEDuKRh3wE498uVKhcgcnNa8aAt3jEALw_wcB)
 * Nylon webbing (25mm wide, 70cm length per strap, typical cost £1/metre, e.g. https://www.profabrics.co.uk/products/traditional-weave-webbing-25mm?variant=5940930499)
 * Stainless steel Metal D-rings (25mm, 2 per strap, typical cost 50-85p each, e.g. https://www.gsproducts.co.uk/4mm-x-25mm-stainless-steel-d-rings/)
 * Stainless steel carbine hooks with no eye (40-60mm, 2 per strap, typical cost £1.30-£2.50 each, e.g. https://www.force4.co.uk/carbine-hook-no-eye.html)
