@@ -251,27 +251,19 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 
 ## Ultimate Shopping List [for system without hydrophone]
 
-1 x Sit on top kayak
-
-1 x Paddle
-
+* 1 x Sit on top kayak
+* 1 x Paddle
 -----
-
-1 x Bopla bocube box
-
-2 x Single bolt deck eye plates
-
-1 x Index DR1 marine gland [optional]
-
-4 x M4/16 flat cap allen head bolts, washers and nuts [optional]
-
+* 1 x Bopla bocube box
+* 2 x Single bolt deck eye plates
+* 1 x Silica gel packet
+* 1 x Index DR1 marine gland [optional]
+* 4 x M4/16 flat cap allen head bolts, washers and nuts [optional]
 -----
-
-1 x Raspberry Pi 3B+
-
-1 x 16GB micro SD card
-
-1 x 16GB USB Stick
+* 1 x Raspberry Pi 3B+
+* 1 x 16GB micro SD card
+* 1 x 16GB USB Stick
+-----
 
 2 x 4oz lead fishing weights
 
@@ -289,7 +281,6 @@ Cable crimps
 
 Silicon sealant (and dispensing gun)
 
-1 x Silica gel packet
 
 Nylon webbing (25mm wide x 3 m long)
 
@@ -324,6 +315,8 @@ Electric drill and various sized drill bits (for drilling into plastic and rubbe
 * Single Bolt Deck Eye Plates - (https://www.gsproducts.co.uk/stainless-steel-round-deck-eye-plate-threaded-stud)
 * Raspberry Pi 3B - (https://thepihut.com/products/raspberry-pi-3-model-b?variant=1138129768&gclid=CjwKCAjwqqrmBRAAEiwAdpDXtAHTv03cJMtlvpesj1rbbC7be2ebVGAtsCfNsCSoCrC3_404ACsrLBoCesEQAvD_BwE)
 * 16 GB micro SD Card - (https://www.amazon.co.uk/SanDisk-microSDHC-Memory-Adapter-Performance/dp/B073K14CVB?ref_=fsclp_pl_dp_1)
+* Anker Battery - (https://www.amazon.co.uk/Anker-Portable-bar-Sized-High-Speed-Technology/dp/B00P8SY7HQ)
+* USB Flash Drive 16 GB - (https://www.currys.co.uk/gbuk/computing-accessories/data-storage/usb-flash-drives/sandisk-ultra-flair-usb-3-0-memory-stick-32-gb-silver-black-10142341-pdt.html)
 
 * Nylon webbing (25mm wide, 70cm length per strap, typical cost £1/metre, e.g. https://www.profabrics.co.uk/products/traditional-weave-webbing-25mm?variant=5940930499)
 * Stainless steel Metal D-rings (25mm, 2 per strap, typical cost 50-85p each, e.g. https://www.gsproducts.co.uk/4mm-x-25mm-stainless-steel-d-rings/)
