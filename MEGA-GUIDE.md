@@ -145,11 +145,17 @@ Each strap requires:
 * 2 carbine hooks
 * 1 plastic tension lock
 
-Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="326" height="245"> 
+Piece 1: 
 
-Piece 2: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162237.jpg" width="326" height="245">
+<img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="326" height="245"> 
 
-Piece 1 and 2 together: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162109.jpg" width="245" height="326">
+Piece 2: 
+
+<img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162237.jpg" width="326" height="245">
+
+Piece 1 and 2 together: 
+
+<img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162109.jpg" width="245" height="326">
 
 ### Raspberry Pi
 
