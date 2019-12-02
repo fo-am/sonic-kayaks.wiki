@@ -302,6 +302,8 @@ Nylon webbing (25mm wide x 3 m long)
 
 1 x wire stripper
 
+1 x scalpel or sharp knife
+
 Various sized spanners
 
 Various sized crosshead screwdrivers
