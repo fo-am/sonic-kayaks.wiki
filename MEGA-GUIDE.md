@@ -254,7 +254,9 @@ Cable ties
 
 Cable crimps
 
-Silicon sealant
+Silicon sealant (and dispensing gun)
+
+1 x silica gel packet
 
 ## Ultimate Tools List
 
