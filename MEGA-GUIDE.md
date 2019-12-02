@@ -321,6 +321,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * USB Flash Drive 16 GB - (https://www.currys.co.uk/gbuk/computing-accessories/data-storage/usb-flash-drives/sandisk-ultra-flair-usb-3-0-memory-stick-32-gb-silver-black-10142341-pdt.html)
 * Ultimate Ears MegaBoom 3 Waterpoof Bluetooth Speaker - (https://www.johnlewis.com/ultimate-ears-megaboom-3-bluetooth-waterproof-portable-speaker/p3713666) 
 * Ublox NEO-M8N GPS with compass - (https://www.unmannedtechshop.co.uk/product/ublox-neo-m8n-gps-with-compass)
+* Waterproof DS18B20 Temperature Sensor - (https://www.dx.com/p/waterproof-ds18b20-temperature-sensor-with-adapter-module-for-arduino-2068262?tc=GBP&ta=GB&gclid=CjwKCAjwqqrmBRAAEiwAdpDXtCF2JecZfpEUn2UkcFXpkkYrrMW-Ar_yfwG29KnPV91u_eRUA1mvIBoC2pwQAvD_BwE)
 
 * Nylon webbing (25mm wide, 70cm length per strap, typical cost £1/metre, e.g. https://www.profabrics.co.uk/products/traditional-weave-webbing-25mm?variant=5940930499)
 * Stainless steel Metal D-rings (25mm, 2 per strap, typical cost 50-85p each, e.g. https://www.gsproducts.co.uk/4mm-x-25mm-stainless-steel-d-rings/)
