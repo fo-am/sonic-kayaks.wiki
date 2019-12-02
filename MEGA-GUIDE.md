@@ -134,9 +134,14 @@ As with the D1 Marine Gland, it is recommended to replace the fixing screws with
 
 #### Making Straps
 
-Three identical straps are needed for securing the Sonic Kayak system to a standard sit-on-top kayak.
+Three identical straps are needed for securing the Sonic Kayak system to a standard sit-on-top kayak. You will need to either use a sewing machine to stitch these, or sew by hand. To stop the ends of the webbing from fraying, run a lit match along the cut edge to melt the fibres together.
 
-You will need to either use a sewing machine to stitch these, or sew by hand. To stop the ends of the webbing from fraying, run a lit match along the cut edge to melt the fibres together.
+Each strap requires:
+
+* 70 cm of webbing
+* 2 metal D-rings
+* 2 carbine hooks
+* 1 plastic tension lock
 
 Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="326" height="245"> 
 
@@ -283,8 +288,6 @@ Nylon webbing (25mm wide x 3 m long)
 1 x Spool of strong polyester or nylon thread
 
 
-
-
 ## Ultimate Tools List
 
 1 x cable crimper
@@ -298,3 +301,12 @@ Various sized crosshead screwdrivers
 Dremel and multiple drill bit and sanding/filing attachments.
 
 Electric drill and various sized drill bits (for drilling into plastic and rubber)
+
+## Example component links
+
+* Nylon webbing (25mm wide, 70cm length per strap, typical cost £1/metre, e.g. https://www.profabrics.co.uk/products/traditional-weave-webbing-25mm?variant=5940930499)
+* Stainless steel Metal D-rings (25mm, 2 per strap, typical cost 50-85p each, e.g. https://www.gsproducts.co.uk/4mm-x-25mm-stainless-steel-d-rings/)
+* Stainless steel carbine hooks with no eye (40-60mm, 2 per strap, typical cost £1.30-£2.50 each, e.g. https://www.force4.co.uk/carbine-hook-no-eye.html)
+* Plastic tension lock (1 per strap, typical cost 50-75p, e.g http://www.highlander-outdoor.com/shop/tension-lock)
+* Strong polyester or nylon thread (typical price £1-4, e.g. https://www.hobbycraft.co.uk/gutermann-white-extra-strong-polyester-thread-100-m/584111-1000)
+
