@@ -288,21 +288,15 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 -----
 ###### General
 * Cable ties
-* Cable crimps
+* Cable crimping components
 * Silicon sealant (and dispensing gun)
-
-
-
-
-
-
-
-
-
 
 ## Ultimate Tools List
 * Cable crimper
 * Wire strippers
+* Soldering Iron and Solder
+* Tweezers
+* Needle nose pliers
 * Scalpel or sharp knife
 * Various sized spanners
 * Various sized crosshead screwdrivers
