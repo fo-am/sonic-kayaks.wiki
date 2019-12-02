@@ -326,4 +326,3 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * Stainless steel carbine hooks with no eye (40-60mm, 2 per strap, typical cost £1.30-£2.50 each, e.g. https://www.force4.co.uk/carbine-hook-no-eye.html)
 * Plastic tension lock (1 per strap, typical cost 50-75p, e.g http://www.highlander-outdoor.com/shop/tension-lock)
 * Strong polyester or nylon thread (typical price £1-4, e.g. https://www.hobbycraft.co.uk/gutermann-white-extra-strong-polyester-thread-100-m/584111-1000)
-
