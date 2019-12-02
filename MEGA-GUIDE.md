@@ -260,7 +260,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * 2 x Round deck eye plates with M6 threaded stud and nut
 * 1 x Silica gel packet
 * 1 x Index DR1 marine gland [optional]
-* 4 x M4/16 flat cap allen head bolts, washers and nuts [optional]
+* 4 x M4 x 16 Countersunk Socket/Allen Cap Marine Grade Nuts and Screws  [optional]
 * 1 x Electronics housing [laser cut from plywood]
 -----
 ###### Straps
@@ -310,6 +310,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 ## Example component links
 
 * Bopla Bocube, Polycarbonate Enclosure, IP66, IP68, Flanged, 271 x 170 x 90mm Graphite Grey - (https://uk.rs-online.com/web/p/general-purpose-enclosures/7739676) 
+* M4 x 16 Countersunk Socket/Allen Cap Marine Grade Nuts and Screws - (https://www.baselinemarine.com/shopdisplayproducts.asp?id=138&cat=Socket+%28Allen+Key%29+Machine+Screws)
 * Single Bolt Deck Eye Plates - (https://www.gsproducts.co.uk/stainless-steel-round-deck-eye-plate-threaded-stud)
 * Raspberry Pi 3B - (https://thepihut.com/products/raspberry-pi-3-model-b?variant=1138129768&gclid=CjwKCAjwqqrmBRAAEiwAdpDXtAHTv03cJMtlvpesj1rbbC7be2ebVGAtsCfNsCSoCrC3_404ACsrLBoCesEQAvD_BwE)
 * 16 GB micro SD Card - (https://www.amazon.co.uk/SanDisk-microSDHC-Memory-Adapter-Performance/dp/B073K14CVB?ref_=fsclp_pl_dp_1)
