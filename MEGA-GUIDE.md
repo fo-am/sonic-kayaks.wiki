@@ -296,6 +296,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * Cable crimper
 * Wire strippers
 * Soldering Iron and Solder
+* G-clamps
 * Tweezers
 * Needle nose pliers
 * Scalpel or sharp knife
