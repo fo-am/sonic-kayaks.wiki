@@ -251,21 +251,26 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 
 ## Ultimate Shopping List [for system without hydrophone]
 
+###### Kayak kit
 * 1 x Sit on top kayak
 * 1 x Paddle
 -----
+###### Housing
 * 1 x Bopla bocube box
 * 2 x Round deck eye plates with M6 threaded stud and nut
 * 1 x Silica gel packet
 * 1 x Index DR1 marine gland [optional]
 * 4 x M4/16 flat cap allen head bolts, washers and nuts [optional]
 -----
+###### Computer
 * 1 x Raspberry Pi 3B+
 * 1 x 16GB micro SD card
 * 1 x 16GB USB Stick
 -----
+###### Sound
 * 1 x Ultimate Ears MegaBoom 3 Waterpoof Bluetooth Speaker 
 -----
+###### Temperature
 * 2 x Waterproof DS18B20 temperature sensors
 * 2 x 4oz lead fishing weights
 * 2 x Spherical cork floats
