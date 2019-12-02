@@ -261,6 +261,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * 1 x Silica gel packet
 * 1 x Index DR1 marine gland [optional]
 * 4 x M4/16 flat cap allen head bolts, washers and nuts [optional]
+* 1 x Electronics housing [laser cut from plywood]
 -----
 ###### Straps
 * Nylon webbing (25mm wide x 3 m long)
