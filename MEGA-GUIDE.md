@@ -80,7 +80,7 @@ Currently a Tascam iXZ mic & guitar interface is used as a pre-amp. It is powere
 
 ## Configuration & Modification Guides
 
-### Box, Straps & Fixtures
+### Box, Fixtures & Straps
 
 #### Fitting and Modifying the Index D1 Marine Gland
 
