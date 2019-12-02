@@ -255,7 +255,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * 1 x Paddle
 -----
 * 1 x Bopla bocube box
-* 2 x Single bolt deck eye plates
+* 2 x Round deck eye plates with M6 threaded stud and nut
 * 1 x Silica gel packet
 * 1 x Index DR1 marine gland [optional]
 * 4 x M4/16 flat cap allen head bolts, washers and nuts [optional]
@@ -264,22 +264,26 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * 1 x 16GB micro SD card
 * 1 x 16GB USB Stick
 -----
+* 1 x Ultimate Ears MegaBoom 3 Waterpoof Bluetooth Speaker 
+-----
+* 2 x Waterproof DS18B20 temperature sensors
+* 2 x 4oz lead fishing weights
+* 2 x Spherical cork floats
+-----
+###### General
+* Cable ties
+* Cable crimps
+* Silicon sealant (and dispensing gun)
 
-2 x 4oz lead fishing weights
 
-2 x Spherical cork floats
 
-2 x Waterproof DS18B20 sensors
 
-2 x Round deck eye plates with M6 threaded stud and nut
+
+
 
 1 x wide D / U bolt / U shackle (~30 mm wide)
 
-Cable ties
 
-Cable crimps
-
-Silicon sealant (and dispensing gun)
 
 
 Nylon webbing (25mm wide x 3 m long)
@@ -317,6 +321,7 @@ Electric drill and various sized drill bits (for drilling into plastic and rubbe
 * 16 GB micro SD Card - (https://www.amazon.co.uk/SanDisk-microSDHC-Memory-Adapter-Performance/dp/B073K14CVB?ref_=fsclp_pl_dp_1)
 * Anker Battery - (https://www.amazon.co.uk/Anker-Portable-bar-Sized-High-Speed-Technology/dp/B00P8SY7HQ)
 * USB Flash Drive 16 GB - (https://www.currys.co.uk/gbuk/computing-accessories/data-storage/usb-flash-drives/sandisk-ultra-flair-usb-3-0-memory-stick-32-gb-silver-black-10142341-pdt.html)
+* Ultimate Ears MegaBoom 3 Waterpoof Bluetooth Speaker - (https://www.johnlewis.com/ultimate-ears-megaboom-3-bluetooth-waterproof-portable-speaker/p3713666) 
 
 * Nylon webbing (25mm wide, 70cm length per strap, typical cost £1/metre, e.g. https://www.profabrics.co.uk/products/traditional-weave-webbing-25mm?variant=5940930499)
 * Stainless steel Metal D-rings (25mm, 2 per strap, typical cost 50-85p each, e.g. https://www.gsproducts.co.uk/4mm-x-25mm-stainless-steel-d-rings/)
