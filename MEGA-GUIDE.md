@@ -248,6 +248,8 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 
 2 x Round deck eye plates with M6 threaded stud and nut
 
+1 x wide D / U bolt / U shackle (~30 mm wide)
+
 Cable ties
 
 Cable crimps
