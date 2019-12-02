@@ -262,6 +262,14 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * 1 x Index DR1 marine gland [optional]
 * 4 x M4/16 flat cap allen head bolts, washers and nuts [optional]
 -----
+###### Straps
+* Nylon webbing (25mm wide x 3 m long)
+* 6 x Stainless steel Metal D-rings (25mm)
+* 6 x Stainless steel carbine hooks with no eye (40-60mm)
+* 3 x Plastic tension lock 
+* 1 x wide D / U bolt / U shackle (~30 mm wide)
+* 1 x Spool of strong polyester or nylon thread
+-----
 ###### Computer
 * 1 x Raspberry Pi 3B+
 * 1 x 16GB micro SD card
@@ -269,6 +277,9 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 -----
 ###### Sound
 * 1 x Ultimate Ears MegaBoom 3 Waterpoof Bluetooth Speaker 
+-----
+###### GPS
+* 1 x Ublox NEO-M8N GPS with compass
 -----
 ###### Temperature
 * 2 x Waterproof DS18B20 temperature sensors
@@ -286,37 +297,19 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 
 
 
-1 x wide D / U bolt / U shackle (~30 mm wide)
 
-
-
-
-Nylon webbing (25mm wide x 3 m long)
-
-6 x Stainless steel Metal D-rings (25mm)
-
-6 x Stainless steel carbine hooks with no eye (40-60mm)
-
-3 x Plastic tension lock 
-
-1 x Spool of strong polyester or nylon thread
 
 
 ## Ultimate Tools List
-
-1 x cable crimper
-
-1 x wire stripper
-
-1 x scalpel or sharp knife
-
-Various sized spanners
-
-Various sized crosshead screwdrivers
-
-Dremel and multiple drill bit and sanding/filing attachments.
-
-Electric drill and various sized drill bits (for drilling into plastic and rubber)
+* Cable crimper
+* Wire strippers
+* Scalpel or sharp knife
+* Various sized spanners
+* Various sized crosshead screwdrivers
+* Flathead screwdriver
+* Dremel and multiple drill bit and sanding/filing attachments
+* Sewing machine
+* Electric drill and various sized drill bits (for drilling into plastic and rubber)
 
 ## Example component links
 
@@ -327,6 +320,7 @@ Electric drill and various sized drill bits (for drilling into plastic and rubbe
 * Anker Battery - (https://www.amazon.co.uk/Anker-Portable-bar-Sized-High-Speed-Technology/dp/B00P8SY7HQ)
 * USB Flash Drive 16 GB - (https://www.currys.co.uk/gbuk/computing-accessories/data-storage/usb-flash-drives/sandisk-ultra-flair-usb-3-0-memory-stick-32-gb-silver-black-10142341-pdt.html)
 * Ultimate Ears MegaBoom 3 Waterpoof Bluetooth Speaker - (https://www.johnlewis.com/ultimate-ears-megaboom-3-bluetooth-waterproof-portable-speaker/p3713666) 
+* Ublox NEO-M8N GPS with compass - (https://www.unmannedtechshop.co.uk/product/ublox-neo-m8n-gps-with-compass)
 
 * Nylon webbing (25mm wide, 70cm length per strap, typical cost £1/metre, e.g. https://www.profabrics.co.uk/products/traditional-weave-webbing-25mm?variant=5940930499)
 * Stainless steel Metal D-rings (25mm, 2 per strap, typical cost 50-85p each, e.g. https://www.gsproducts.co.uk/4mm-x-25mm-stainless-steel-d-rings/)
