@@ -36,6 +36,8 @@ An Index Marine DR1 gland can be attached to the side of the system housing. Hol
 
 An Index Marine DG30 gland can be attached to the side of the system housing. One hole of the required diameter can be drilled into the rubber, and a vertical slit made with a craft knife (if required when the cable attachment is bigger than the cable). This gland is suitable for cables with connectors larger than the cable diameter.
 
+<img src="https://github.com/nebogeo/sonic-kayaks/blob/master/pictures/hardware/dg_20_gland_1.jpg" width="290" height="250"> <img src="https://github.com/nebogeo/sonic-kayaks/blob/master/pictures/hardware/dg_20_gland_2.jpg" width="160" height="250">
+
 ### Electronics Frame
 
 To ensure that electronic components within the system housing are organised and at lower risk of interference with each other, a plywood frame *[LINK]* was custom designed. The components of the rig can be cut from plywood or similar materials with a laser cutter.
