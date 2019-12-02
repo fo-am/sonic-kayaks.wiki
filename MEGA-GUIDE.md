@@ -80,7 +80,7 @@ Currently a Tascam iXZ mic & guitar interface is used as a pre-amp. It is powere
 
 ## Configuration & Modification Guides
 
-### Box & Fixtures
+### Box, Straps & Fixtures
 
 #### Fitting and Modifying the Index D1 Marine Gland
 
@@ -131,6 +131,18 @@ As with the D1 Marine Gland, it is recommended to replace the fixing screws with
 3) Optionally shorten the shaft of the bolt (by ~50%), so that it doesn't protrude into the inside of the box. This can be done with a hacksaw or dremel metal disc cutter. It may be easier to do this with the dremel once the next step is complete. 
 
 4) Twist plate to screw into box, adding a bit of silicon sealant on the inside and outside. Secure with nut. 
+
+#### Making Straps
+
+Three identical straps are needed for securing the Sonic Kayak system to a standard sit-on-top kayak.
+
+You will need to either use a sewing machine to stitch these, or sew by hand. To stop the ends of the webbing from fraying, run a lit match along the cut edge to melt the fibres together.
+
+Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="326" height="245"> 
+
+Piece 2: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162237.jpg" width="326" height="245">
+
+Piece 1 and 2 together: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162109.jpg" width="245" height="326">
 
 ### Raspberry Pi
 
