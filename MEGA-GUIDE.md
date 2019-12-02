@@ -26,6 +26,8 @@ The Bopla Bocube general purpose enclosure is a waterproof and dustproof plastic
 
 Deck eye plates with hooks [need to be attached](#fitting-deck-eye-plates) to the housing to allow for it to be secured to the kayak.  
 
+Once the system construction is complete, place the silica gel packet at the bottom of the box, then asemble the [electronics frame](#electronics-frame), and secure electronic components. 
+
 ### Cable Glands [optional]   
 
 Some sensors require cables to run from inside to outside the system housing, allowing contact with the natural environment, whilst keeping components inside the box dry. This can be achieved with cable glands.
