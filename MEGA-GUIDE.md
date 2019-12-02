@@ -124,11 +124,11 @@ As with the D1 Marine Gland, it is recommended to replace the fixing screws with
 
 1) Mark holes (optionally using masking tape to draw on) on the two short edges of the box. Ensure that the height does not conflict with the wooden electronics mount.  
 
-2) Drill holes <= 6 mm.
+2) Drill holes into the side of the box (<= 6 mm).
 
-3) Optionally shorten the bolt, so that it doesn't protrude into the inside of the box.
+3) Optionally shorten the shaft of the bolt (by ~50%), so that it doesn't protrude into the inside of the box. This can be done with a hacksaw or dremel metal disc cutter. It may be easier to do this with the dremel once the next step is complete. 
 
-4) Twist plate to screw into box, adding a bit of silicon sealant on the inside and outside.
+4) Twist plate to screw into box, adding a bit of silicon sealant on the inside and outside. Secure with nut. 
 
 ### Raspberry Pi
 
