@@ -40,9 +40,7 @@ An Index Marine DG30 gland can be attached to the side of the system housing. On
 
 ### Electronics Frame
 
-To ensure that electronic components within the system housing are organised and at lower risk of interference with each other, a plywood frame *[LINK]* was custom designed. The components of the rig can be cut from plywood or similar materials with a laser cutter.
-
-The frame was designed to be easy to construct (no tools required), to make the system more visually appealing, and mainly to keep the battery and GPS separate from other components.
+To ensure that electronic components within the system housing are organised and at lower risk of interference with each other, a [plywood frame](https://github.com/fo-am/sonic-kayaks/blob/master/electronics_mount.svg) was custom designed. The frame was designed to be easy to construct (no tools required), to make the system more visually appealing, and mainly to keep the battery and GPS separate from other components. The different parts of the frame can be cut from plywood or similar materials with a laser cutter. The main plates require glueing together with wood glue and g-clamps. 
 
 ### Raspberry Pi
 
@@ -261,7 +259,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * 1 x Silica gel packet
 * 1 x Index DR1 marine gland [optional]
 * 4 x M4 x 16 Countersunk Socket/Allen Cap Marine Grade Nuts and Screws  [optional]
-* 1 x Electronics housing [laser cut from plywood]
+* 1 x Electronics frame [laser cut from plywood]
 -----
 ###### Straps
 * Nylon webbing (25mm wide x 3 m long)
@@ -291,6 +289,7 @@ Newer models of GNSS receiver such as the UBLOX NEO-M8N have the capability to r
 * Cable ties
 * Cable crimping components
 * Silicon sealant (and dispensing gun)
+* Wood glue
 
 ## Ultimate Tools List
 * Cable crimper
