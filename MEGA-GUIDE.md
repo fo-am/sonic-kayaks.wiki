@@ -270,7 +270,20 @@ Cable crimps
 
 Silicon sealant (and dispensing gun)
 
-1 x silica gel packet
+1 x Silica gel packet
+
+Nylon webbing (25mm wide x 3 m long)
+
+6 x Stainless steel Metal D-rings (25mm)
+
+6 x Stainless steel carbine hooks with no eye (40-60mm)
+
+3 x Plastic tension lock 
+
+1 x Spool of strong polyester or nylon thread
+
+
+
 
 ## Ultimate Tools List
 
