@@ -1,8 +1,6 @@
 ### Enclosure
 
-Two types of enclosures are currently being used:
-
-- The Bopla Bocube 96025234 (231 x 125 x 90mm) 
+The main waterproof used to house the electronics:
 - The Bopla Bocube 96026334 (271 x 170 x 90mm)   
 
 They were chosen for the following reasons:
@@ -17,19 +15,19 @@ Cable glands are used for waterproof cable installations. They allows cables to 
 
 Two types of cable gland were used (both IP68 rated and allow the user to drill holes of desired sizes in rubber seal). 
 
-1) Index Marine DR1 (replacing the screws with M4x16 cap head bolts, nuts and washers)
-2) Index Marine DG20 (replacing the screws with M4x16 cap head bolts, nuts and washers)
+1 x Index Marine DR1 (replacing the screws with M4x16 cap head bolts, nuts and washers)
+1 x Index Marine DG20 (replacing the screws with M4x16 cap head bolts, nuts and washers)
 
 <img src="https://github.com/nebogeo/sonic-kayaks/blob/master/pictures/hardware/dg_20_gland_1.jpg" width="290" height="250"> <img src="https://github.com/nebogeo/sonic-kayaks/blob/master/pictures/hardware/dg_20_gland_2.jpg" width="160" height="250">
 
 
-### Side hooks
+### Side attachments
 
-A side hook was attached with two bolts on either side of the box. These are used to attach the speakers and securing straps once on board the kayak. 
+An eye plate was attached on either side of the box. These are used to attach straps to secure the box to the kayak. The 6mm version of [these](https://www.gsproducts.co.uk/stainless-steel-round-deck-eye-plate-threaded-stud/) are suitable.
 
 ### Sealant
 
-A dab of silicon sealant was placed in the bolt recesses on the cable glands and also on the bolts used for the two side hooks.
+A dab of silicon sealant was placed in the bolt recesses on the cable glands and also on the bolts used for the two eye plates.
 
 
 
