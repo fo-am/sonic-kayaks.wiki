@@ -1,5 +1,7 @@
 # Recipe for a turbidity sensor
 
+**Making the cable with LED and LDR**
+
 Ingredients:
 * Cable: 4 core 0.14mm 26AWG (thin and flexible to avoid breakage, but not too thin!)
 * Heat shrink for sealing cable: 4mm 'thin' & 8mm 'fat' unshrunk width
@@ -20,5 +22,15 @@ Instructions:
 
 The electronic components are waterproofed using resin, cast in a simple home-made mold.
 
-Make 2 blocks of plasticine, about 2.5cm wide, 3cm long and 1.5cm deep. Then use a scalpel to cut a rectangular hole in each block, about 1 cm wide, 2cm long and 1 cm deep. Cut a small opening at one end for the cable to fit through.
+Ingredients:
+* Plasticine
+* PVA mould release agent (e.g. [this](https://www.easycomposites.co.uk/#!/wax-and-mould-release-agents/PVA-mould-release-agent.html))
+
+Instructions:
+1. Make 2 blocks of plasticine, about 2.5cm wide, 3cm long and 1.5cm deep. Then use a scalpel to cut a rectangular hole in each block, about 1 cm wide, 2cm long and 1 cm deep. Cut a small opening at one end for the cable to fit through.
+2. Use a paintbrush to coat the inside of the blocks with PVA release agent, leave to dry. Re-coat it 3-4 times until there is a thick blue coat. This can take a couple of days including drying time, depending on the weather and warmth.
+
+**Making the housing**
+
+The main housing is essentially a tube, that is as light proof as possible. For a cheap version, cut a ~25cm length of ~4cm diameter black plumbing pipe. For a more expensive version, 3D print one of [these](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/3dp/turbid-tube.stl), and two of [these](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/3dp/turbid-cap.stl) from matt black plastic (if using Shapeways, it's called Black Natural Versatile Plastic). The more expensive version has end caps that can be siliconed into place, to block further light and reduce the amount of debris entering the tube - it also has a fin to help keep the orientation in the water, and attachment holes for straps.
 
