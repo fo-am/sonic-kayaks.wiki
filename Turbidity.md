@@ -46,7 +46,7 @@ Instructions:
 
 2. Use a paintbrush to coat the inside of the blocks with PVA release agent, leave to dry. Re-coat it 3-4 times until there is a thick blue coat. This can take a couple of days including drying time, depending on the weather and warmth.
 
-![](https://www.flickr.com/photos/foam/49987044523/in/dateposted/)
+![](https://live.staticflickr.com/65535/49987044523_58310cd275_c_d.jpg)
 
 **Making the housing**
 
