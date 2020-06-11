@@ -7,13 +7,6 @@ Ingredients:
 * Heat shrink for sealing cable: 4mm 'thin' & 8mm 'fat' unshrunk width
 * White 3mm LED (deets?)
 * Light Dependent Resistor (deets?)
-* Stripboard
-* Indicator LED
-* 3 4X1 pins
-* 2 15X1 sockets 
-* 1 10KΩ resistor
-* 2 100Ω resistors
-* Thin insulated wire (can use same as in the 4 core cable)
 
 Cable instructions:
 1. Cut 3-4m of cable
@@ -24,8 +17,17 @@ Cable instructions:
 6. Cut wires as close to shrink wrap as possible and solder LDR and LED
 7. Test both before the next step as this will save a lot of time if they are not working! You can test the LDR with a multimeter and the LED by using a 100Ω resistor and the 3.3V supply from the Raspberry Pi
 
-Making the circuit board (this reads turbididy and air pollution sensor)
+**Making the circuit board (this reads turbididy and air pollution sensor)**
 
+Ingredients:
+* Stripboard
+* Indicator LED
+* 3 4X1 pins
+* 2 15X1 sockets 
+* 1 10KΩ resistor
+* 2 100Ω resistors
+* Thin insulated wire (can use same as in the 4 core cable)
+Instructions:
 1. Cut 20X20 area of strip board
 2. Cut tracks as described in plan
 3. Solder components as indicated
@@ -40,6 +42,7 @@ The electronic components are waterproofed using resin, cast in a simple home-ma
 Ingredients:
 * Plasticine
 * PVA mould release agent (e.g. [this](https://www.easycomposites.co.uk/#!/wax-and-mould-release-agents/PVA-mould-release-agent.html))
+* Resin [DETAILS NEEDED]
 
 Instructions:
 1. Make 2 blocks of plasticine, about 2.5cm wide, 3cm long and 1.5cm deep. Then use a scalpel to cut a rectangular hole in each block, about 1 cm wide, 2cm long and 1 cm deep. Cut a small slot at one end for the cable to fit through. They should look something like this:
@@ -59,4 +62,12 @@ Instructions:
 **Making the housing**
 
 The main housing is essentially a tube, that is as light proof as possible. For a cheap version, cut a ~25cm length of ~4cm diameter black plumbing pipe. For a more expensive version, 3D print one of [these](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/3dp/turbid-tube.stl), and two of [these](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/3dp/turbid-cap.stl) from matt black plastic (if using Shapeways, it's called Black Natural Versatile Plastic). The more expensive version has end caps that can be siliconed into place, to block further light and reduce the amount of debris entering the tube - it also has a fin to help keep the orientation in the water, and attachment holes for straps.
+
+**Making the rigging to hold it to the kayak**
+
+Ingredients:
+* Tubular nylon webbing, 2.5cm wide
+* Velcro (both fluffy and hooked sides), 2.5cm wide
+* Polyester thread
+
 
