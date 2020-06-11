@@ -42,9 +42,17 @@ Ingredients:
 * PVA mould release agent (e.g. [this](https://www.easycomposites.co.uk/#!/wax-and-mould-release-agents/PVA-mould-release-agent.html))
 
 Instructions:
-1. Make 2 blocks of plasticine, about 2.5cm wide, 3cm long and 1.5cm deep. Then use a scalpel to cut a rectangular hole in each block, about 1 cm wide, 2cm long and 1 cm deep. Cut a small opening at one end for the cable to fit through. They should look something like this:
+1. Make 2 blocks of plasticine, about 2.5cm wide, 3cm long and 1.5cm deep. Then use a scalpel to cut a rectangular hole in each block, about 1 cm wide, 2cm long and 1 cm deep. Cut a small slot at one end for the cable to fit through. They should look something like this:
+
+![](https://live.staticflickr.com/65535/49994719906_168dcc5f64_z_d.jpg)
 
 2. Use a paintbrush to coat the inside of the blocks with PVA release agent, leave to dry. Re-coat it 3-4 times until there is a thick blue coat. This can take a couple of days including drying time, depending on the weather and warmth.
+
+3. Place the LED in one plasticine mold and the LDR in the other, with the light/sensor facing up and the cable sitting in the slot. Press some extra plasticine into the slot to hold the cable in place.
+
+4. Mix resin according to instructions (to reduce the bubbles, mix very slowly and keep everything warm), then pour slowly into the molds. The plastic of the LED should be just poking out of the resin, and the LDR should be just below the surface of the resin. Leave to dry for 72 hours. See the image below.
+
+5. Pull away the plasticine and pull/scrape off the blue PVA layer - you should be left with the components encased in two small solid blocks of resin, looking like the right hand part of the image below.
 
 ![](https://live.staticflickr.com/65535/49987044523_58310cd275_c_d.jpg)
 
