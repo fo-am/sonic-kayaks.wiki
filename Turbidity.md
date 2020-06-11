@@ -42,8 +42,11 @@ Ingredients:
 * PVA mould release agent (e.g. [this](https://www.easycomposites.co.uk/#!/wax-and-mould-release-agents/PVA-mould-release-agent.html))
 
 Instructions:
-1. Make 2 blocks of plasticine, about 2.5cm wide, 3cm long and 1.5cm deep. Then use a scalpel to cut a rectangular hole in each block, about 1 cm wide, 2cm long and 1 cm deep. Cut a small opening at one end for the cable to fit through.
+1. Make 2 blocks of plasticine, about 2.5cm wide, 3cm long and 1.5cm deep. Then use a scalpel to cut a rectangular hole in each block, about 1 cm wide, 2cm long and 1 cm deep. Cut a small opening at one end for the cable to fit through. They should look something like this:
+
 2. Use a paintbrush to coat the inside of the blocks with PVA release agent, leave to dry. Re-coat it 3-4 times until there is a thick blue coat. This can take a couple of days including drying time, depending on the weather and warmth.
+
+![](https://www.flickr.com/photos/foam/49987044523/in/dateposted/)
 
 **Making the housing**
 
