@@ -27,6 +27,7 @@ Ingredients:
 * 1 10KΩ resistor
 * 2 100Ω resistors
 * Thin insulated wire (can use same as in the 4 core cable)
+
 Instructions:
 1. Cut 20X20 area of strip board
 2. Cut tracks as described in plan
