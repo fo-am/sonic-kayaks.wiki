@@ -13,6 +13,8 @@ Instructions:
 4. Cut 1x 3cm fat heat shrink and cover join for extra strength
 5. Bend pins on LDR and LED at right angles close to package, cut - remembering LED anode/cathode
 6. Cut wires as close to shrink wrap as possible and solder LDR and LED
+7. Test both before the next step as this will save a lot of time if they are not working! You can test the LDR with a multimeter and the LED by using a 100Ω resistor and the 3.3V supply from the Raspberry Pi
+
 
 **Waterproofing the electronic components**
 
