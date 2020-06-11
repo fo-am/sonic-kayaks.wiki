@@ -14,6 +14,7 @@
         - [GPS](https://github.com/fo-am/sonic-kayaks/wiki/GPS)
         - [Hydrophone](https://github.com/fo-am/sonic-kayaks/wiki/Hydrophone)
         - [Thermometer](https://github.com/fo-am/sonic-kayaks/wiki/Thermometer)
+        - [Turbidity](https://github.com/fo-am/sonic-kayaks/wiki/Turbidity)
     - [Sound Cards](https://github.com/fo-am/sonic-kayaks/wiki/Sound-Cards)
 - [Software](https://github.com/fo-am/sonic-kayaks/wiki/Software)
     - [GPS Driver](https://github.com/fo-am/sonic-kayaks/wiki/GPS-Driver)
