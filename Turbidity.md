@@ -71,8 +71,11 @@ Ingredients:
 * Velcro (both fluffy and hooked sides), 2.5cm wide
 * Polyester thread
 
-1. Cut an 80cm length of tubular webbing, a 30cm length of the hooked side of velcro, and an 8cm length of the fluffy side of velcro. Use a match to melt the ends of the tubular webbing so it doesn't fray. Place the pieces on top of each other such that the fluffy velcro piece is on top (with the fluff upwards), the tubular webbing is in the middle, and the hooked velcro is on the bottom (with the hooks upwards). The alignment of the pieces is shown below. Repeat this 2 more times so you end up with 3 pieces of webbing with velcro attached to each - these are the main straps that go around the turbidity sensor tube.
+1. Cut an 80cm length of tubular webbing, a 30cm length of the hooked side of velcro, and an 8cm length of the fluffy side of velcro. Use a match to melt the ends of the tubular webbing so it doesn't fray. Place the pieces on top of each other such that the fluffy velcro piece is on top (with the fluff upwards), the tubular webbing is in the middle, and the hooked velcro is on the bottom (with the hooks upwards). The alignment of the pieces is shown below. Stitch the three pieces together strongly (3 times along each edge) - this is a thick piece so it can help to tack them together first, and you'll probably need a modern sewing machine to get through it. Repeat this 2 more times so you end up with 3 pieces of webbing with velcro attached to each - these are the main straps that go around the turbidity sensor tube, and the velcro secures the straps to the tube.
 
 ![Turbidity sensor main straps](https://live.staticflickr.com/65535/50008497852_c7ebe16fd0_c_d.jpg)
 
+2. Cut a 35cm length of both the hooked and fluffy sides of velcro. Stick the velcro together, and overlap it by 2-3cm with the other end of the tubular webbing - see image below for the alignment. Stitch the three pieces together strongly. Repeat this 2 more times so you end up with 3 pieces of webbing with velcro attached to each end - this completes the main straps that go around the turbidity sensor tube, and the velcro just added secures the straps to the kayak handle.
+
+![Turbidity sensor main straps step 2](https://live.staticflickr.com/65535/50008550317_dfd39ef328_c_d.jpg)
 
