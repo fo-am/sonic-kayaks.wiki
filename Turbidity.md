@@ -71,4 +71,8 @@ Ingredients:
 * Velcro (both fluffy and hooked sides), 2.5cm wide
 * Polyester thread
 
+1. Cut an 80cm length of tubular webbing, a 30cm length of the hooked side of velcro, and an 8cm length of the fluffy side of velcro. Use a match to melt the ends of the tubular webbing so it doesn't fray. Place the pieces on top of each other such that the fluffy velcro piece is on top (with the fluff upwards), the tubular webbing is in the middle, and the hooked velcro is on the bottom (with the hooks upwards). The alignment of the pieces is shown below. Repeat this 2 more times so you end up with 3 pieces of webbing with velcro attached to each - these are the main straps that go around the turbidity sensor tube.
+
+![Turbidity sensor main straps](https://live.staticflickr.com/65535/50008497852_c7ebe16fd0_c_d.jpg)
+
 
