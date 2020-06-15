@@ -79,7 +79,7 @@ Ingredients:
 
 ![Turbidity sensor main straps step 2](https://live.staticflickr.com/65535/50008550317_dfd39ef328_c_d.jpg)
 
-3. Cut 3 x 70cm and 3 x 15cm pieces of 6mm diameter wood dowel or any other solid material (e.g. plastic or non-rusting metal) - shown in the image below.
+3. Cut 2 x 70cm and 3 x 15cm pieces of 6mm diameter wood dowel or any other solid material (e.g. plastic or non-rusting metal) - shown in the image below.
 
 4. Line the 3 main straps up parallel to each other, and in line with the holes on the 3D printed turbidity tube, or your piece of plumbing tube. Cut 3 x 18cm pieces of tubular webbing and melt one end of each piece to stop fraying, don't melt the other end yet - these are the cross pieces. Line your three cross pieces up perpendicular to your three main straps, at roughly equal distances along the length of the main straps - see below:
 
@@ -89,6 +89,10 @@ Stitch the melted end of each cross strap to the first of the main straps, in on
 
 Now attach the middle of each cross strap to the middle main strap - you need to be able to pass a piece of wood dowel through the cross straps, so sew a straight line at the top and bottom of each cross strap to secure it in place.
 
-Insert 1 short piece of wood dowel into each of the cross straps (this is where the webbing being tubular comes in!). Now that the dowel is in the webbing tube, melt the other end of the cross strap to stop it fraying. Stitch each cross strap to the third main strap, in one straight line close to the melted ende of the cross strap.
+Insert 1 short piece of wood dowel into each of the cross straps (this is where the webbing being tubular comes in!). Now that the dowel is in the webbing tube, melt the other end of the cross strap to stop it fraying. Stitch each cross strap to the third main strap, in one straight line close to the melted end of the cross strap.
 
-4. 
+5. Cut 4 x 8cm pieces of plain webbing. Melt each end of each piece to stop fraying. Fold each piece in half to form a loop, with the melted ends together. Attach these at equal distances along the outer edge of one of the main straps, stitching a single line close to the outer edge of the main strap.
+
+All stitch lines for steps (4) and (5) are shown in the image below as it is a bit confusing!
+
+6. Cut a small hole in the top end of each of the outer main straps, but make sure you only go through one side of the tubular webbing - these holes as so you can slide the long pieces of dowel into the main strap tubes. Hold each hole open and melt around the edges to stop it fraying.
