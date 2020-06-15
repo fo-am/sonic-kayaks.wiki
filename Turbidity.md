@@ -79,10 +79,16 @@ Ingredients:
 
 ![Turbidity sensor main straps step 2](https://live.staticflickr.com/65535/50008550317_dfd39ef328_c_d.jpg)
 
-3. Line the 3 main straps up parallel to each other, and in line with the holes on the 3D printed turbidity tube, or your piece of plumbing tube. Cut 3 x 18cm pieces of tubular webbing and melt one end of each piece to stop fraying, don't melt the other end yet - these are the cross pieces. Line your three cross pieces up perpendicular to your three main straps, at roughly equal distances along the length of the main straps - see below:
+3. Cut 3 x 70cm and 3 x 15cm pieces of 6mm diameter wood dowel or any other solid material (e.g. plastic or non-rusting metal) - shown in the image below.
+
+4. Line the 3 main straps up parallel to each other, and in line with the holes on the 3D printed turbidity tube, or your piece of plumbing tube. Cut 3 x 18cm pieces of tubular webbing and melt one end of each piece to stop fraying, don't melt the other end yet - these are the cross pieces. Line your three cross pieces up perpendicular to your three main straps, at roughly equal distances along the length of the main straps - see below:
 
 ![Alignment of main and cross straps.](https://live.staticflickr.com/65535/50008623982_2188241be9_c_d.jpg)
 
 Stitch the melted end of each cross strap to the first of the main straps, in one straight line close to the melted edge of the cross strap.
 
-4. Cut 3 x 70cm and 3 x 15cm pieces of 6mm diameter wood dowel or any other solid material (e.g. plastic or non-rusting metal) - shown in the image above.
+Now attach the middle of each cross strap to the middle main strap - you need to be able to pass a piece of wood dowel through the cross straps, so sew a straight line at the top and bottom of each cross strap to secure it in place.
+
+Insert 1 short piece of wood dowel into each of the cross straps (this is where the webbing being tubular comes in!). Now that the dowel is in the webbing tube, melt the other end of the cross strap to stop it fraying. Stitch each cross strap to the third main strap, in one straight line close to the melted ende of the cross strap.
+
+4. 
