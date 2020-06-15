@@ -43,7 +43,7 @@ The electronic components are waterproofed using resin, cast in a simple home-ma
 Ingredients:
 * Plasticine
 * PVA mould release agent (e.g. [this](https://www.easycomposites.co.uk/#!/wax-and-mould-release-agents/PVA-mould-release-agent.html))
-* Resin [DETAILS NEEDED]
+* Resin (we used [this resin](https://www.easycomposites.co.uk/#!/resin-gel-silicone-adhesive/epoxy-resin/EL2-epoxy-laminating-resin.html) and [this hardener](https://www.easycomposites.co.uk/#!/resin-gel-silicone-adhesive/epoxy-resin/at30-epoxy-resin-hardener-fast-or-slow.html), mixed together in a 10(resin):3(hardener) ratio)
 
 Instructions:
 1. Make 2 blocks of plasticine, about 2.5cm wide, 3cm long and 1.5cm deep. Then use a scalpel to cut a rectangular hole in each block, about 1 cm wide, 2cm long and 1 cm deep. Cut a small slot at one end for the cable to fit through. They should look something like this:
