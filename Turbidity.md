@@ -64,12 +64,14 @@ Instructions:
 
 The main housing is essentially a tube, that is as light proof as possible. For a cheap version, cut a ~25cm length of ~4cm diameter black plumbing pipe. For a more expensive version, 3D print one of [these](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/3dp/turbid-tube.stl), and two of [these](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/3dp/turbid-cap.stl) from matt black plastic (if using Shapeways, it's called Black Natural Versatile Plastic). The more expensive version has end caps that can be siliconed into place, to block further light and reduce the amount of debris entering the tube - it also has a fin to help keep the orientation in the water, and attachment holes for straps.
 
-**Making the rigging to hold it to the kayak**
+**Making the straps to hold it to the kayak**
 
 Ingredients:
-* Tubular nylon webbing, 2.5cm wide
-* Velcro (both fluffy and hooked sides), 2.5cm wide
-* Polyester thread
+* Tubular nylon webbing, 2.5cm wide, 3m long
+* Nylon webbing (not tubular), 2.5cm wide, 32cm long
+* Velcro (both fluffy and hooked sides), 2.5cm wide, 2m long
+* Wood dowel, 6mm diameter, 185cm long
+* Polyester thread, e.g [this](https://www.etsy.com/uk/listing/779664540/gutermann-sew-all-eco-thread-rpet-100m?ref=yr_purchases) which is recycled.
 
 1. Cut an 80cm length of tubular webbing, a 30cm length of the hooked side of velcro, and an 8cm length of the fluffy side of velcro. Use a match to melt the ends of the tubular webbing so it doesn't fray. Place the pieces on top of each other such that the fluffy velcro piece is on top (with the fluff upwards), the tubular webbing is in the middle, and the hooked velcro is on the bottom (with the hooks upwards). The alignment of the pieces is shown below. Stitch the three pieces together strongly (3 times along each edge) - this is a thick piece so it can help to tack them together first, and you'll probably need a modern sewing machine to get through it. Repeat this 2 more times so you end up with 3 pieces of webbing with velcro attached to each - these are the main straps that go around the turbidity sensor tube, and the velcro secures the straps to the tube.
 
@@ -85,14 +87,14 @@ Ingredients:
 
 ![Alignment of main and cross straps.](https://live.staticflickr.com/65535/50008623982_2188241be9_c_d.jpg)
 
-Stitch the melted end of each cross strap to the first of the main straps, in one straight line close to the melted edge of the cross strap.
+5. Stitch the melted end of each cross strap to the first of the main straps, in one straight line close to the melted edge of the cross strap (as shown by the top three yellow lines in the image below).
 
-Now attach the middle of each cross strap to the middle main strap - you need to be able to pass a piece of wood dowel through the cross straps, so sew a straight line at the top and bottom of each cross strap to secure it in place.
+6. Now attach the middle of each cross strap to the middle main strap - you need to be able to pass a piece of wood dowel through the cross straps, so sew a straight line at the top and bottom of each cross strap to secure it in place (as shown by the middle set of six yellow lines in the image below).
 
-Insert 1 short piece of wood dowel into each of the cross straps (this is where the webbing being tubular comes in!). Now that the dowel is in the webbing tube, melt the other end of the cross strap to stop it fraying. Stitch each cross strap to the third main strap, in one straight line close to the melted end of the cross strap.
+7. Insert 1 short piece of wood dowel into each of the cross straps (this is where the webbing being tubular comes in!). Now that the dowel is in the webbing tube, melt the other end of the cross strap to stop it fraying. Stitch each cross strap to the third main strap, in one straight line close to the melted end of the cross strap (as shown by the bottom three yellow lines in the image below). The dowel should now be secured within the tube.
 
-5. Cut 4 x 8cm pieces of plain webbing. Melt each end of each piece to stop fraying. Fold each piece in half to form a loop, with the melted ends together. Attach these at equal distances along the outer edge of one of the main straps, stitching a single line close to the outer edge of the main strap.
+8. Cut 4 x 8cm pieces of plain webbing. Melt each end of each piece to stop fraying. Fold each piece in half to form a loop, with the melted ends together. Attach these at equal distances along the outer edge of one of the main straps, stitching a single line close to the outer edge of the main strap (as shown in red on the image below). These are to hold the cables.
 
-All stitch lines for steps (4) and (5) are shown in the image below as it is a bit confusing!
+9. Cut a small hole in the top end of each of the outer main straps (location marked in blue on the image below), but make sure you only go through one side of the tubular webbing. Hold each hole open and melt around the edges to stop it fraying. Slide the long pieces of dowel into the main strap tubing. The straps are now complete!
 
-6. Cut a small hole in the top end of each of the outer main straps, but make sure you only go through one side of the tubular webbing - these holes as so you can slide the long pieces of dowel into the main strap tubes. Hold each hole open and melt around the edges to stop it fraying.
+![Kayak turbidity sensor straps completed with stitch lines marked](https://live.staticflickr.com/65535/50008877132_86969dd4c3_k_d.jpg)
