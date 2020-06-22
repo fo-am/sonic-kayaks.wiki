@@ -73,6 +73,7 @@ Ingredients:
 * Wood dowel, 6mm diameter, 185cm long
 * Polyester thread, e.g [this](https://www.etsy.com/uk/listing/779664540/gutermann-sew-all-eco-thread-rpet-100m?ref=yr_purchases) which is recycled.
 
+Instructions:
 1. Cut an 80cm length of tubular webbing, a 30cm length of the hooked side of velcro, and an 8cm length of the fluffy side of velcro. Use a match to melt the ends of the tubular webbing so it doesn't fray. Place the pieces on top of each other such that the fluffy velcro piece is on top (with the fluff upwards), the tubular webbing is in the middle, and the hooked velcro is on the bottom (with the hooks upwards). The alignment of the pieces is shown below. Stitch the three pieces together strongly (3 times along each edge) - this is a thick piece so it can help to tack them together first, and you'll probably need a modern sewing machine to get through it. Repeat this 2 more times so you end up with 3 pieces of webbing with velcro attached to each - these are the main straps that go around the turbidity sensor tube, and the velcro secures the straps to the tube.
 
 ![Turbidity sensor main straps](https://live.staticflickr.com/65535/50008497852_c7ebe16fd0_c_d.jpg)
@@ -98,3 +99,23 @@ Ingredients:
 9. Cut a small hole in the top end of each of the outer main straps (location marked in blue on the image below), but make sure you only go through one side of the tubular webbing. Hold each hole open and melt around the edges to stop it fraying. Slide the long pieces of dowel into the main strap tubing. The straps are now complete!
 
 ![Kayak turbidity sensor straps completed with stitch lines marked](https://live.staticflickr.com/65535/50008877132_86969dd4c3_k_d.jpg)
+
+**Assembly**
+
+Ingredients:
+* 1-2 packs of black Sugru
+* Silicone sealant (transparent)
+* Small cable ties if you're using plumbing pipe instead of the 3D printed tube
+
+Instructions:
+1. Drill one small hole in each rectangular recess of the 3D printed tube (or just in the piece of plumbing tube if that is what you are using) located so that when you put the resin blocks into the recesses, the LED pokes through one hole, and the LDR is aligned with the other hole (if you are using plumbing pipe, make the holes half way along the length of the pipe, and at right angles to each other).
+
+2. Fix the resin blocks into the recesses using sugru, making sure the LED and LDR are aligned with the holes, and the sugru doesn't go over them. Squidge a little sugru into any gaps around the edges to secure it further, and begin to block out light. Temporarily tape the resin blocks in place while the sugru dries.
+
+3. Once the sugru has dried, either cover the backs and sides of the resin blocks with more black sugru to block out the light, or use a matt black waterproof paint to do the same job. Leave this to dry.
+
+4. Use the velcro straps (the straps that are different lengths to each other, on the end furthest from where you poked the dowel through the holes) to wrap around the 3D printed tube, passing the long piece of velcro through the slots on the bottom of the tube, and making sure they are tight around the tube before sticking the velcro together. If you are using plumbing pipe, do the same thing, but you might also want to drill one or two small holes in the pipe to cable tie the outer straps in place so they don't slip off.
+
+5. Apply a bead of silicone sealant around the ends of the 3D printed tube, and put the end caps in - once it dries, the silicone will stop them falling out but can easily be removed later if you need to clean inside the tube. If you're using plumbing pipe, don't worry about this step (the end caps help to stop debris entering the tube, and to block out light - if necessary, you can use any sort of mesh, fixed with an elastic band).
+
+6. Pass the end of the cable up and through the small tabs on the side of the outermost strap, then it can be passed through the rectangular cable gland into the main electronics box.
