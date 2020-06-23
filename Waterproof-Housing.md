@@ -20,6 +20,13 @@ Two types of cable gland were used (both IP68 rated and allow the user to drill 
 
 <img src="https://github.com/nebogeo/sonic-kayaks/blob/master/pictures/hardware/dg_20_gland_1.jpg" width="290" height="250"> <img src="https://github.com/nebogeo/sonic-kayaks/blob/master/pictures/hardware/dg_20_gland_2.jpg" width="160" height="250">
 
+The rectangular gland (DR1) is fitted on one of the long sides of the box, towards one corner. Begin by drilling 4 small pilot holes in the box, and screw the back of the gland onto the box using the M4x16 bolts, then fitting the nuts and washers to the inside of the box, applying a bit of silicone to the bolt end before doing it up to seal the hole. You can then drill 3 evenly spaced holes through the centre gap where the cables will pass through - use a 4mm drill bit for these.
+
+[PHOTO]
+
+The round gland (DG20) is for the hydrophone and is fitted on the opposite long side of the box, towards the diagonally opposite corner. You need to drill a hole in the box that is big enough for the hydrophone plug to go through, we use a 20mm hole cutting drill bit for this. Then, drill 3 small pilot holes in the box, and screw the back of the glad onto the box using the M4x16 bolts, then fitting the nuts and washers to the inside of the box, applying a bit of silicone to the bolt end before doing it up to seal the hole.
+
+[PHOTO]
 
 ### Side attachments
 
