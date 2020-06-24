@@ -27,7 +27,7 @@ We decided to use strip board to construct the sensor interface rather than desi
 * 1 10KΩ resistor
 * 1 4.7KΩ resistor
 * 2 100Ω resistors
-* 2 15 way header sockets*
+* 2 15 way header sockets
 * 3 4 way header pins 
 * 1 3 way header pins
 * Thin insulated single core wire (a bit easier as it doesn't fray when pushing it through the strip board and cause short circuits) 
@@ -54,3 +54,5 @@ We decided to use strip board to construct the sensor interface rather than desi
 7. While still disconnected, plug in the Arduino to your computer and program it using the [Arduino IDE](https://www.arduino.cc/en/main/software) (it might work with the web version, I haven't tried that) with [this sketch](https://github.com/fo-am/sonic-kayaks/tree/master/hardware/firmware/turbid_pm). It's probably easiest to download the whole repo and load it from there. 
 
 6. Disconnect the Arduino and plug it into it's sockets (these means you can remove it and use it for other projects). Check it works by plugging it in via USB again. The LED should flash 10 times to indicate that it is happy - you don't need to plug in any of the other sensors to run this check.
+
+7. I've found it's important to treat the board to prevent corrosion - this is particularly the case as even though it'll be in a waterproof box, we are going to be using it in a kayak on the sea! Clear nail varnish can be applied to coat the soldering and tracks - it is also possible to solder through this but it burns away the varnish so I only recommend doing this once its been tested. 
