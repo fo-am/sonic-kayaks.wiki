@@ -2,6 +2,6 @@ Welcome to the sonic-kayaks wiki!
 
 Here you will find details about both the hardware and software used in the current Sonic Kayaks setup.
 
-To build a Sonic Kayak system, have a look at the [MEGA GUIDE](https://github.com/fo-am/sonic-kayaks/wiki/MEGA-GUIDE).
+Please note that the wiki is currently under development as we add new sensors to the system - we will be working on it most days in June/July 2020.
 
 See the contents page >>------------- this way ------------------------------------------------------------>
