@@ -1,4 +1,3 @@
-## About
 **Ingredients:**
 * 1 x DolphinEar DE-PRO balanced hydrophone (This is the best hydrophone we could find on a low budget (<£300) - be aware that good hydrophones can cost >£1,000, and you should choose a hydrophone that is appropriate for your interests).
 * 2 x small cable ties
