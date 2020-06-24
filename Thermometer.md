@@ -24,4 +24,6 @@ The sensors are supplied on short cables, which you will need to lengthen - in a
 
 ![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/waterproof-extend.jpg)
 
-4. Cover the join with 6.4 mm heat shrink, this will be the outer protection - heat to seal.
+4. Record which colour wires are soldered to which on the sensor!
+
+5. Cover the join with 6.4 mm heat shrink, this will be the outer protection - heat to seal.
