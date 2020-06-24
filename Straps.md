@@ -18,7 +18,9 @@ TOTAL COST = approximately £30
 **Instructions:**
 You will need to either use a sewing machine to stitch these, or sew by hand. To stop the ends of the webbing from fraying, run a lit match along the cut edge to melt the fibres together.
 
-Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="326" height="245"> 
+Piece 1: Cut a piece of webbing approx. 20cm long, melt the ends to stop it fraying. Sew a D-ring on one end, and the tension lock on the other end, with 4cm of webbing overlapped and strongly sewn at each end. It should look like this:
+
+<img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="326" height="245"> 
 
 Piece 2: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162237.jpg" width="326" height="245">
 
