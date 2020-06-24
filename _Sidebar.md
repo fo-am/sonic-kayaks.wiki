@@ -1,7 +1,5 @@
 ### Table of Contents
 
-[MEGA GUIDE](https://github.com/fo-am/sonic-kayaks/wiki/MEGA-GUIDE)
-
 - Specific Guides
     - [Bluetooth on Raspberry Pi](https://github.com/fo-am/sonic-kayaks/wiki/Configuring-Bluetooth-on-the-Raspberry-Pi)
     - [Resizing-an-sdcard-image](https://github.com/fo-am/sonic-kayaks/wiki/Resizing-an-sdcard-image-to-fit)
