@@ -1,6 +1,6 @@
-# Sensor Interface for turbididy, air pollution and thermometer
-
 As the Raspberry Pi cannot on it's own read analogue voltages from the turbidity sensor, we use an Arduino to do this for us. As the Arduino is also capable of reading the other sensors, we use it as a hub to collect data to pass on the the Raspberry Pi. This also has the side effect of freeing up interfaces on the Pi to (for example) use more advanced GPS units.
+
+![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/stripboard/shot.jpg)
 
 We decided to use strip board to construct the sensor interface rather than design a bespoke PCB design for various reasons:
 
