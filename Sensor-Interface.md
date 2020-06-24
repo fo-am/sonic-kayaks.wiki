@@ -12,6 +12,9 @@ Ingredients:
 Instructions:
 1. Cut 20X20 area of strip board
 2. Cut tracks as described in plan
+
+![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/stripboard/cutting.png)
+
 3. Solder components as indicated
 4. Insert Arduino nano into sockets (sockets means you can remove it and use it for other projects)
 5. Program Arduino
