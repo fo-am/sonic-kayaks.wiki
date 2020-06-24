@@ -15,7 +15,7 @@ Instructions:
 
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/stripboard/cutting.png)
 
-3. Solder components as indicated
+3. Solder components as indicated [the Fritzing project is here](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/stripboard/turbid.fzz)
 
 ![](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/stripboard/turbid_bb.png)
 
