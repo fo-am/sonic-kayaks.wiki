@@ -1,4 +1,4 @@
-**Making the circuit board (this reads turbididy and air pollution sensor)**
+**Sensor Interface for turbididy, air pollution and thermometer**
 
 Ingredients:
 * Stripboard
