@@ -33,7 +33,7 @@ We decided to use strip board to construct the sensor interface rather than desi
 
 (The header pins/sockets are commonly known as "Dupont" but are actually "Mini-PV", try searching for either.)
 
-Total cost for materials from e.g. [Bitsbox](https://www.bitsbox.co.uk): £10.32
+Total cost for materials from e.g. [Bitsbox](https://www.bitsbox.co.uk): **£10.32**
 
 ## Instructions
 
