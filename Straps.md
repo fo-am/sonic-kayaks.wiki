@@ -1,4 +1,4 @@
-Three identical straps are needed for securing the Sonic Kayak system to a standard sit-on-top kayak.
+Three identical straps are needed for securing the Sonic Kayak system to a standard sit-on-top kayak. Two are used to attach the main electronics box to the back of the kayak, and one is used to attach the speaker to the bottle holder in the middle of the kayak.
 
 These are made from:
 * Nylon webbing (25mm wide, 70cm length per strap, typical cost £1/metre, e.g. https://www.profabrics.co.uk/products/traditional-weave-webbing-25mm?variant=5940930499)
