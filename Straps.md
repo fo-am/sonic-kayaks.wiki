@@ -1,6 +1,6 @@
 Three identical straps are needed for securing the Sonic Kayak system to a standard sit-on-top kayak. Two are used to attach the main electronics box to the back of the kayak, and one is used to attach the speaker to the bottle holder in the middle of the kayak.
 
-These are made from:
+**Ingredients:**
 * Nylon webbing (25mm wide, 70cm length per strap, typical cost £1/metre, e.g. https://www.profabrics.co.uk/products/traditional-weave-webbing-25mm?variant=5940930499)
 * Stainless steel Metal D-rings (25mm, 2 per strap, typical cost 50-85p each, e.g. https://www.gsproducts.co.uk/4mm-x-25mm-stainless-steel-d-rings/)
 * Stainless steel carbine hooks with no eye (40-60mm, 2 per strap, typical cost £1.30-£2.50 each, e.g. https://www.force4.co.uk/carbine-hook-no-eye.html)
@@ -15,6 +15,7 @@ Tension lock x 3 = £3
 Thread x 1 = £4
 TOTAL COST = approximately £30
 
+**Instructions:**
 You will need to either use a sewing machine to stitch these, or sew by hand. To stop the ends of the webbing from fraying, run a lit match along the cut edge to melt the fibres together.
 
 Piece 1: <img src="https://github.com/fo-am/sonic-kayaks/blob/master/pictures/hardware/IMG_20190509_162213.jpg" width="326" height="245"> 
