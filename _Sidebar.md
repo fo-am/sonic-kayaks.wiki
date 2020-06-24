@@ -11,6 +11,7 @@
         - [Hydrophone](https://github.com/fo-am/sonic-kayaks/wiki/Hydrophone)
         - [Thermometer](https://github.com/fo-am/sonic-kayaks/wiki/Thermometer)
         - [Turbidity](https://github.com/fo-am/sonic-kayaks/wiki/Turbidity)
+        - [Air Particulate Matter](https://github.com/fo-am/sonic-kayaks/wiki/Air-Particulate-Matter)
     - [Waterproof Housing](https://github.com/fo-am/sonic-kayaks/wiki/Waterproof-Housing)
     - [Straps](https://github.com/fo-am/sonic-kayaks/wiki/Straps)
     - [Raspberry Pi](https://github.com/fo-am/sonic-kayaks/wiki/Raspberry-Pi)
