@@ -16,6 +16,9 @@ Instructions:
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/stripboard/cutting.png)
 
 3. Solder components as indicated
+
+![](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/stripboard/turbid_bb.png)
+
 4. Insert Arduino nano into sockets (sockets means you can remove it and use it for other projects)
 5. Program Arduino
 6. Check output to serial monitor
