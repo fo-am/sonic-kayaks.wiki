@@ -3,8 +3,9 @@
 **Making the cable with LED and LDR**
 
 Ingredients:
-* Cable: 4 core 0.14mm 26AWG (thin and flexible to avoid breakage, but not too thin!)
-* Heat shrink for sealing cable: 4mm 'thin' & 8mm 'fat' unshrunk width
+* Cable: 4 core 0.14mm 26AWG (£15.29 for 50 m) - thin and flexible to avoid breakage, but not too thin!
+* Heat shrink 2.4mm (£1.50 for 1.2m)
+* Heat shrink 6.4mm (£2.43 for 1.2m)
 * White 3mm LED (deets?)
 * Light Dependent Resistor (deets?)
 
