@@ -49,6 +49,10 @@ We decided to use strip board to construct the sensor interface rather than desi
 
 ![](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/stripboard/turbid_bb.png)
 
+When done it should look something like this:
+
+![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/stripboard/solder.jpg)
+
 5. Check with the multimeter that there are no solder "bridges" between tracks etc. The more testing you can do saves so much time later on.
 
 7. While still disconnected, plug in the Arduino to your computer and program it using the [Arduino IDE](https://www.arduino.cc/en/main/software) (it might work with the web version, I haven't tried that) with [this sketch](https://github.com/fo-am/sonic-kayaks/tree/master/hardware/firmware/turbid_pm). It's probably easiest to download the whole repo and load it from there. 
