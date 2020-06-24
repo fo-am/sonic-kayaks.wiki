@@ -10,7 +10,7 @@
 * Heat shrink 6.4mm (£2.43 for 1.2m)
 * Extra cable: 4 Core, 26 AWG, 0.14 mm² (£15.29 for 50 m)
 
-Most of these materials are the same as for the [Turbidity] sensor.
+Most of these materials are the same as for the [[Turbidity]] sensor.
 
 **Instructions:**
 
