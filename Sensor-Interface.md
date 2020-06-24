@@ -22,8 +22,6 @@ We decided to use strip board to construct the sensor interface rather than desi
 
 * Strip board
 * Indicator LED
-* 3 4X1 pins
-* 2 15X1 sockets 
 * 1 10KΩ resistor
 * 1 4.7KΩ resistor
 * 2 100Ω resistors
@@ -34,6 +32,8 @@ We decided to use strip board to construct the sensor interface rather than desi
 * Arduino Nano (you can use any version 3 or above, including Nano Every)
 
 (The header pins/sockets are commonly known as "Dupont" but are actually "Mini-PV", try searching for either.)
+
+Total cost for materials from e.g. [Bitsbox](https://www.bitsbox.co.uk): £10.32
 
 ## Instructions
 
