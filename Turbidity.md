@@ -17,25 +17,6 @@ Cable instructions:
 6. Cut wires as close to shrink wrap as possible and solder LDR and LED
 7. Test both before the next step as this will save a lot of time if they are not working! You can test the LDR with a multimeter and the LED by using a 100Ω resistor and the 3.3V supply from the Raspberry Pi
 
-**Making the circuit board (this reads turbididy and air pollution sensor)**
-
-Ingredients:
-* Stripboard
-* Indicator LED
-* 3 4X1 pins
-* 2 15X1 sockets 
-* 1 10KΩ resistor
-* 2 100Ω resistors
-* Thin insulated wire (can use same as in the 4 core cable)
-
-Instructions:
-1. Cut 20X20 area of strip board
-2. Cut tracks as described in plan
-3. Solder components as indicated
-4. Insert Arduino nano into sockets (sockets means you can remove it and use it for other projects)
-5. Program Arduino
-6. Check output to serial monitor
-
 **Waterproofing the electronic components**
 
 The electronic components are waterproofed using resin, cast in a simple home-made mold.
