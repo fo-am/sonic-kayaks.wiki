@@ -33,7 +33,7 @@ We decided to use strip board to construct the sensor interface rather than desi
 * Thin insulated single core wire (a bit easier as it doesn't fray when pushing it through the strip board and cause short circuits) 
 * Arduino Nano (you can use any version 3 or above, including Nano Every)
 
-* The header pins/sockets are commonly known as "Dupont" but are actually "Mini-PV", try searching for either.
+(The header pins/sockets are commonly known as "Dupont" but are actually "Mini-PV", try searching for either.)
 
 ## Instructions
 
