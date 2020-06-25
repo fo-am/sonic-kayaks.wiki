@@ -1,5 +1,7 @@
 ## Tools required
 
+![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/thermometer.png)
+
 * Soldering iron
 * Heat gun (if possible, use soldering iron carefully if not)
 * Liquid electrical tape
