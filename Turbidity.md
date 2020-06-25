@@ -1,4 +1,4 @@
-# Recipe for a turbidity sensor
+This is a recipe for a turbidity sensor - which detects the particulate matter content in water, and thus a measurement of pollution. This can be be done fairly simply by recording how occluded a light source becomes as water passes through a tube to prevent outside light from entering. For most scientific uses, relative measurements are sufficient: e.g. so a comparison can then be made with clear water.
 
 ![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/turbidity.png)
 
