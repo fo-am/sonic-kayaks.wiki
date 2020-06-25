@@ -1,5 +1,7 @@
 # Recipe for a turbidity sensor
 
+![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/turbidity.png)
+
 **Making the cable with LED and LDR**
 
 Ingredients:
