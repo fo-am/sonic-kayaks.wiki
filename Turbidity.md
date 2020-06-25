@@ -12,7 +12,7 @@ This is a recipe for a turbidity sensor - which detects the particulate matter c
 * White Clear Lens 3mm LED 3000mcd 20mA (£0.35)
 * Light Dependent Resistor (LDR) 8k-24k at 10 lux. 1M dark resistance. 5mm diameter. (£0.34)
 
-## Cable instructions:
+## Instructions:
 
 We need to make a cable that will be resistant to wear and underwater usage:
 
