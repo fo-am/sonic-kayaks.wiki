@@ -2,35 +2,46 @@
 
 ![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/turbidity.png)
 
-**Making the cable with LED and LDR**
+# Making the cable with LED and LDR
 
-Ingredients:
+## Ingredients:
+
 * Cable: 4 core 0.14mm 26AWG (£15.29 for 50 m) - thin and flexible to avoid breakage, but not too thin!
 * Heat shrink 2.4mm (£1.50 for 1.2m)
 * Heat shrink 6.4mm (£2.43 for 1.2m)
-* White 3mm LED (deets?)
-* Light Dependent Resistor (deets?)
+* White Clear Lens 3mm LED 3000mcd 20mA (£0.35)
+* Light Dependent Resistor (LDR) 8k-24k at 10 lux. 1M dark resistance. 5mm diameter. (£0.34)
 
-Cable instructions:
+## Cable instructions:
+
+We need to make a cable that will be resistant to wear and underwater usage:
+
 1. Cut 3-4m of cable
 2. Strip ~12cm of outer insulator to expose 4 insulated wires
 3. Cut 2x 10 cm pieces of thin heat shrink and heat over two pairs of wires
-4. Cut 1x 3cm fat heat shrink and cover join for extra strength
-5. Bend pins on LDR and LED at right angles close to package, cut - remembering LED anode/cathode
-6. Cut wires as close to shrink wrap as possible and solder LDR and LED
-7. Test both before the next step as this will save a lot of time if they are not working! You can test the LDR with a multimeter and the LED by using a 100Ω resistor and the 3.3V supply from the Raspberry Pi
+4. Cut 1x 3cm fat heat shrink and cover the join for extra strength
 
-**Waterproofing the electronic components**
+![](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/turb-cable-1.jpg)
+
+5. Bend pins on LDR and LED at right angles close to package, cut short - remembering LED anode/cathode
+6. Cut wires as close to shrink wrap as possible and solder LDR and LED
+
+![](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/turb-cable.jpg)
+
+7. Test both before the next step as this will save a lot of time if they are not working! You can test the LDR with a multimeter (shielding from light and see if it responds) and the LED by using a 100Ω resistor and the 3.3V supply from the Raspberry Pi.
+
+# Waterproofing the electronic components
 
 The electronic components are waterproofed using resin, cast in a simple home-made mold.
 
-Ingredients:
+## Ingredients
 * Plasticine (e.g. https://www.hobbycraft.co.uk/newplast-white-modelling-clay-500g/569572-1007) [£3.50]
 * PVA mould release agent (e.g. [this](https://www.easycomposites.co.uk/#!/wax-and-mould-release-agents/PVA-mould-release-agent.html)) [£3.47]
 * Resin (we used [this resin and hardener](https://www.easycomposites.co.uk/#!/resin-gel-silicone-adhesive/epoxy-resin/EL2-epoxy-laminating-resin.html), mixed together in a 10(resin):3(hardener) ratio) [£10]
 TOTAL APPROX COST = £16.97
 
-Instructions:
+## Instructions
+
 1. Make 2 blocks of plasticine, about 2.5cm wide, 3cm long and 1.5cm deep. Then use a scalpel to cut a rectangular hole in each block, about 1 cm wide, 2cm long and 1 cm deep. Cut a small slot at one end for the cable to fit through. They should look something like this:
 
 ![](https://live.staticflickr.com/65535/49994719906_168dcc5f64_z_d.jpg)
@@ -51,9 +62,9 @@ The main housing is essentially a tube, that is as light proof as possible. For 
 
 The cost of this will vary hugely - from ~£2 if you are using plumbing pipe to ~£212 if you use Shapeways to print the tube and end caps, and somewhere in between if you print it yourself.
 
-**Making the straps to hold it to the kayak**
+# Making the straps to hold it to the kayak
 
-Ingredients:
+## Ingredients
 * Tubular nylon webbing, 2.5cm wide, 3m long (e.g. https://www.profabrics.co.uk/products/tubular-webbing-25mm?variant=5940866755) [£1.95]
 * Nylon webbing (not tubular), 2.5cm wide, 32cm long (e.g. https://www.profabrics.co.uk/products/tubular-webbing-25mm?variant=5940866755) [72p]
 * Velcro (both fluffy and hooked sides), 2.5cm wide, 2m long (e.g. https://www.profabrics.co.uk/products/sew-on-velcro-25mm?variant=5940923267) [£3.32]
@@ -61,7 +72,7 @@ Ingredients:
 * Polyester thread, e.g [this](https://www.etsy.com/uk/listing/779664540/gutermann-sew-all-eco-thread-rpet-100m?ref=yr_purchases) which is recycled. [£1.95]
 TOTAL APPROX COST: £9.43
 
-Instructions:
+## Instructions
 1. Cut an 80cm length of tubular webbing, a 30cm length of the hooked side of velcro, and an 8cm length of the fluffy side of velcro. Use a match to melt the ends of the tubular webbing so it doesn't fray. Place the pieces on top of each other such that the fluffy velcro piece is on top (with the fluff upwards), the tubular webbing is in the middle, and the hooked velcro is on the bottom (with the hooks upwards). The alignment of the pieces is shown below. Stitch the three pieces together strongly (3 times along each edge) - this is a thick piece so it can help to tack them together first, and you'll probably need a modern sewing machine to get through it. Repeat this 2 more times so you end up with 3 pieces of webbing with velcro attached to each - these are the main straps that go around the turbidity sensor tube, and the velcro secures the straps to the tube.
 
 ![Turbidity sensor main straps](https://live.staticflickr.com/65535/50008497852_c7ebe16fd0_c_d.jpg)
@@ -88,15 +99,17 @@ Instructions:
 
 ![Kayak turbidity sensor straps completed with stitch lines marked](https://live.staticflickr.com/65535/50008877132_86969dd4c3_k_d.jpg)
 
-**Assembly**
+# Final assembly
 
-Ingredients:
+## Ingredients
+
 * 1-2 packs of black Sugru (https://sugru.com/buy/original-formula-black-3-pack) [£7.99]
 * Silicone sealant (transparent e.g. https://www.wickes.co.uk/UniBond-Anti-Mould-Kitchen-and-Bathroom-Sealant-Translucent---274g%0D%0A/p/147508) [£10]
 * Small cable ties if you're using plumbing pipe instead of the 3D printed tube [pennies, buy a pack of 100 as listed elsewhere]
 TOTAL APPROX COST: £17.99
 
-Instructions:
+## Instructions
+
 1. Drill one small hole in each rectangular recess of the 3D printed tube (or just in the piece of plumbing tube if that is what you are using) located so that when you put the resin blocks into the recesses, the LED pokes through one hole, and the LDR is aligned with the other hole (if you are using plumbing pipe, make the holes half way along the length of the pipe, and at right angles to each other).
 
 2. Fix the resin blocks into the recesses using sugru, making sure the LED and LDR are aligned with the holes, and the sugru doesn't go over them. Squidge a little sugru into any gaps around the edges to secure it further, and begin to block out light. Temporarily tape the resin blocks in place while the sugru dries.
