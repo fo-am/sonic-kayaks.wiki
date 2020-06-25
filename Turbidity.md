@@ -23,8 +23,8 @@ We need to make a cable that will be resistant to wear and underwater usage:
 
 ![](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/turb-cable-1.jpg)
 
-5. Bend pins on LDR and LED at right angles close to package, cut short - remembering LED anode/cathode
-6. Cut wires as close to shrink wrap as possible and solder LDR and LED
+5. Bend pins on LDR and LED at right angles close to package, cut short - remembering LED positive (long leg)/negative (short leg)
+6. Cut wires as close to heat shrink as possible and solder LDR and LED. Later we need to encapsulate everything including the start of the heat shrink in resin to fully waterproof everything, so the neater this can be done the easier it will be!
 
 ![](https://github.com/fo-am/sonic-kayaks/blob/master/hardware/turb-cable.jpg)
 
