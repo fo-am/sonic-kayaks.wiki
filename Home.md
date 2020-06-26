@@ -8,4 +8,11 @@ Please note that the wiki is currently under development as we add new sensors t
 
 | Item                                       | Notes                                 | Quantity              | Total Cost                 |
 |--------------------------------------------|---------------------------------------|-----------------------|----------------------------|
-| 1                                          | 2                                     | 3                     | 4                          |
+| Strip board                                |                                       | 1                     | £1.27                      |
+| Indicator LED                              |                                       | 1                     | £0.11                      |
+| 4  resistor                                | 10KΩ,4.7KΩ, 2X100Ω - price is for 230 piece resistor kit | 1  | £2.37                      |
+| 15 way header socket                       |                                       | 2                     | £0.68                      |
+| 3/4 way header pins                        | Price for 36 way strip                | 1                     | £0.32                      |
+| Thin insulated single core wire            |                                       | 1m                    | £0.26                      |
+| Arduino Nano                               |                                       | 1                     | £4.28                      |
+
