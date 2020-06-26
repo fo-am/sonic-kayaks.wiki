@@ -6,13 +6,34 @@ Please note that the wiki is currently under development as we add new sensors t
 
 # Complete Bill of Materials
 
-| Item                                       | Notes                                 | Quantity              | Total Cost                 |
+| Item                          | Part       | Notes                                 | Quantity              | Total Cost                 |
 |--------------------------------------------|---------------------------------------|-----------------------|----------------------------|
-| Strip board                                |                                       | 1                     | £1.27                      |
-| Indicator LED                              |                                       | 1                     | £0.11                      |
-| 4  resistor                                | 10KΩ,4.7KΩ, 2X100Ω - price is for 230 piece resistor kit | 1  | £2.37                      |
-| 15 way header socket                       |                                       | 2                     | £0.68                      |
-| 3/4 way header pins                        | Price for 36 way strip                | 1                     | £0.32                      |
-| Thin insulated single core wire            |                                       | 1m                    | £0.26                      |
-| Arduino Nano                               |                                       | 1                     | £4.28                      |
+| Mini-PV crimp connectors      | Common     |                                       | 100                   | £10.00                     |
+| Mini-PV connector shells      | Common     | 10 each of 4X1 and 3X1 sizes required | 20                    | £2.00                      |
+| Heat shrink 2.4mm             | Common     |                                       | 1.2m                  | £1.50                      |
+| Heat shrink 6.4mm             | Common     |                                       | 1.2m                  | £2.43                      |
+| Sensor cable                  | Common     | 4 Core, 26 AWG, 0.14 mm²              | 50m                   | £15.29                     |
+| Strip board                   | Interface  |                                       | 1                     | £1.27                      |
+| Indicator LED                 | Interface  |                                       | 1                     | £0.11                      |
+| Resistors                     | Interface  | 10KΩ,4.7KΩ, 2X100Ω - price is for 230 piece resistor kit | 1  | £2.37                      |
+| 15 way header socket          | Interface  |                                       | 2                     | £0.68                      |
+| 3/4 way header pins           | Interface  | Price for 36 way strip                | 1                     | £0.32                      |
+| Thin insulated single core wire | Interface|                                       | 1m                    | £0.26                      |
+| Arduino Nano                  | Interface  |                                       | 1                     | £4.28                      |
+| DX Waterproof DS18B20 temperature sensor | Thermometer Sensor |                    | 1                     | £3.00                      |
+| White Clear Lens 3mm LED 3000mcd 20mA | Turbidity Sensor |                         | 1                     | £0.35                      |
+| Light Dependent Resistor (LDR)| Turbidity Sensor | 8k-24k 1M dark resistance. 5mm diameter | 1             | £0.34                      |
+| Plasticine                    | Turbidity Sensor |                                 | 1                     | £3.50                      |
+| PVA mould release agent       | Turbidity Sensor |                                 |                       | £3.47                      |
+| Resin                         | Turbidity Sensor |                                 | 1                     | £16.97                     |
+| Tubular nylon webbing         | Turbidity Sensor | 2.5cm wide                      | 3m                    | £1.95                      |
+| Nylon webbing (not tubular)   | Turbidity Sensor | 2.5cm wide                      | 32cm                  | £0.72                      |
+| Velcro (both fluffy and hooked sides)| Turbidity Sensor | 2.5cm wide               | 2m long               | £3.32                      |
+| Wood dowel                    | Turbidity Sensor | 6mm diameter                    | 185cm long            | £1.49                      | 
+| Polyester thread              | Turbidity Sensor | Recycled.                       | 1                     | £1.95                      | 
+| Black Sugru                   | Turbidity Sensor |                                 | Pack of 3             | £7.99                      |
+| Silicone sealant              | Turbidity Sensor | Transparent                     | 1 tube                | £10.00                     | 
+| Small cable ties              | Turbidity Sensor | If you're using plumbing pipe instead of the 3D printed tube | 100 | ??              |
+
+
 
