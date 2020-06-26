@@ -63,7 +63,7 @@ When done it should look something like this:
 
 # Connecting to the Raspberry Pi
 
-![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/stripboard/pi-connect.png)
+![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/pi-connect.png)
 
 All the sensor data is passed to the Raspberry Pi for realtime sonification and storage for later analysis. This is done using an i2c serial connection, which only needs two wires. Another two connections are needed to provide power for the interface and sensor, which all plug into the 4 pin header connector at the "top" of the board.
 
