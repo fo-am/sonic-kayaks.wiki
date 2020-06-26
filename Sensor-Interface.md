@@ -60,3 +60,11 @@ When done it should look something like this:
 6. Disconnect the Arduino and plug it into it's sockets (these means you can remove it and use it for other projects). Check it works by plugging it in via USB again. The LED should flash 10 times to indicate that it is happy - you don't need to plug in any of the other sensors to run this check.
 
 7. I've found it's important to treat the board to prevent corrosion - this is particularly the case as even though it'll be in a waterproof box, we are going to be using it in a kayak on the sea! Clear nail varnish can be applied to coat the soldering and tracks - it is also possible to solder through this but it burns away the varnish so I only recommend doing this once its been tested. 
+
+# Connecting to the Raspberry Pi
+
+![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/stripboard/pi-connect.jpg)
+
+All the sensor data is passed to the Raspberry Pi for realtime sonification and storage for later analysis. This is done using an i2c serial connection, which only needs two wires. Another two connections are needed to provide power for the interface and sensor.
+
+You can simply use 4 (socket to socket) jumper connectors to provide this connection, or build a custom connector with the same 4-core cable used for the rest of the sensors. The advantage of a custom cable is that you can build one that plugs into the Pi GPIO that won't require remembering which pins are which. 
