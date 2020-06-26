@@ -28,12 +28,14 @@ Please note that the wiki is currently under development as we add new sensors t
 | Resin                         | Turbidity Sensor |                                 | 1                     | £16.97                     |
 | Tubular nylon webbing         | Turbidity Sensor | 2.5cm wide                      | 3m                    | £1.95                      |
 | Nylon webbing (not tubular)   | Turbidity Sensor | 2.5cm wide                      | 32cm                  | £0.72                      |
-| Velcro (both fluffy and hooked sides) | Turbidity Sensor | 2.5cm wide               | 2m long               | £3.32                      |
+| Velcro (both fluffy and hooked sides) | Turbidity Sensor | 2.5cm wide              | 2m long               | £3.32                      |
 | Wood dowel                    | Turbidity Sensor | 6mm diameter                    | 185cm long            | £1.49                      | 
 | Polyester thread              | Turbidity Sensor | Recycled.                       | 1                     | £1.95                      | 
 | Black Sugru                   | Turbidity Sensor |                                 | Pack of 3             | £7.99                      |
 | Silicone sealant              | Turbidity Sensor | Transparent                     | 1 tube                | £10.00                     | 
 | Small cable ties              | Turbidity Sensor | If you're using plumbing pipe instead of the 3D printed tube | 100 | ??              |
-
-
-
+| Turbidity tube                | Turbidity Sensor | Plumbing pipe version           | 1                     | £2.00                      |
+| Turbidity tube                | Turbidity Sensor | Custom 3D printed version with end caps (Shapeways) | 1 | £212.00                    |
+| Air Particulate "nostrils" housing | Air Particulate Sensor | Custom 3D printed housing (Shapeways)    | 1 | £91.54                     |
+| PMS7003 sensor                | Air Particulate Sensor |                           | 1                     | £24.26                     |
+| Adapter for air sensor        | Air Particulate Sensor |                           | 1                     | £2.02                      |
