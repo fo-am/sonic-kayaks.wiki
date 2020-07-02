@@ -3,6 +3,7 @@ This wiki documents the hardware and software used in the current Sonic Kayaks s
 Todo before ACTION test:
 * change firmware to allow pm sensor to power down before recording turbidity
 * get some more usb sticks (#3 is sometimes not mounting at boot)
+* check SK3 turbidity connection
 * check sound quality on hydrophone recording
 * check sensor data log - 50/50 pm/turbid, 10 second intervals, is that a PITA???
 * update hydrophone documentation
