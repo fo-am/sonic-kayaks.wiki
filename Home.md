@@ -6,6 +6,7 @@ Todo before ACTION test:
 * check sound quality on hydrophone recording
 * check sensor data log - 50/50 pm/turbid, 10 second intervals, is that a PITA???
 * update hydrophone documentation
+* software diagram
 
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/full-wiring-action.png)
 
