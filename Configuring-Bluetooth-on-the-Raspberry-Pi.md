@@ -15,4 +15,7 @@ A waterproof Bluetooth speaker is used with the sonic kayaks system. This means 
 # Device IDs
 
 * Fugoo: C4:59:76:05:87:C5
+* Megaboom 1: C0:28:8D:F7:56:CA
+* Megaboom 2: EC:81:93:2A:F7:73
+
 
