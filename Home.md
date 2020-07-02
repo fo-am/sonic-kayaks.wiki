@@ -5,6 +5,7 @@ Todo before ACTION test:
 * get some more usb sticks (#3 is sometimes not mounting at boot)
 * check sound quality on hydrophone recording
 * check sensor data log - 50/50 pm/turbid, 10 second intervals, is that a PITA???
+* update hydrophone documentation
 
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/full-wiring-action.png)
 
