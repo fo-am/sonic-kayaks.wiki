@@ -12,3 +12,7 @@ A waterproof Bluetooth speaker is used with the sonic kayaks system. This means 
 10) Now navigate to `app-kayak/audio_restarter/start_jack.sh` and open for editing.
 11) Repeat step 9.     
 
+# Device IDs
+
+* Fugoo: C4:59:76:05:87:C5
+
