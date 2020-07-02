@@ -1,5 +1,11 @@
 This wiki documents the hardware and software used in the current Sonic Kayaks setup.
 
+Todo before ACTION test:
+* change firmware to allow pm sensor to power down before recording turbidity
+* get some more usb sticks (#3 is sometimes not mounting at boot)
+* check sound quality on hydrophone recording
+* check sensor data log - 50/50 pm/turbid, 10 second intervals, is that a PITA???
+
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/full-wiring-action.png)
 
 Please note that the wiki is currently under development as we add new sensors to the system - we will be working on it most days in June/July 2020, so you can expect to find some sections incomplete.
