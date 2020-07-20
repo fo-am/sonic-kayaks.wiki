@@ -1,12 +1,12 @@
-##Tools required
+## Tools required
 
 * Linux laptop or something you can run SSH on to run commands and edit files on the Raspberry Pi.
 
-##Ingredients
+## Ingredients
 
 * [Ultimate Ears Megaboom 3 bluetooth speaker](https://www.ultimateears.com/en-gb/wireless-speakers/megaboom-3.html) [£140]
 
-##Instructions
+## Instructions
 
 A waterproof Bluetooth speaker is used with the sonic kayaks system. This means that fewer cables need to be used - ultimately reducing the risk of tangling and water ingress. To enable sounds to be transmitted over a Bluetooth connection, the speaker needs to be paired with and connected to the Raspberry Pi. A few bits of software configurations are also required:
 
