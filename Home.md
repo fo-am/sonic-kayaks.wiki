@@ -60,3 +60,4 @@ Please note that the wiki is currently under development as we add new sensors t
 | Index Marine DR1 gland        | Housing    |                                       | 1                     | £36.35                     |
 | Index Marine DG20 gland       | Housing    |                                       | 1                     | £39.91                     |
 | M4x16 nuts, bolts, washers    | Housing    |                                       | 7                     | £26.10 (max)               |
+| Eye plates                    | Housing    | 6mm                                   | 2                     | £2.98                      |
