@@ -55,5 +55,8 @@ Please note that the wiki is currently under development as we add new sensors t
 | USB sound card                | Hydrophone |                                       | 1                     | £10.99                     |
 | Small cable ties              | Hydrophone |                                       | 100                   | £0.76                      |
 | Small fishing weight          | Hydrophone |                                       | 1                     | £0.55                      |
-
-
+| Ply                           | Housing    | 3mm thick, ~A4 sheet                  | 1                     | £3.95                      |
+| Bopla Bocube                  | Housing    | 271 x 170 x 90mm                      | 1                     | £47.54                     |
+| Index Marine DR1 gland        | Housing    |                                       | 1                     | £36.35                     |
+| Index Marine DG20 gland       | Housing    |                                       | 1                     | £39.91                     |
+| M4x16 nuts, bolts, washers    | Housing    |                                       | 7                     | £26.10 (max)               |
