@@ -1,10 +1,11 @@
 These instructions cover the main waterproof electronics box. You will need to have all your sensors ready to go before doing this step.
 
 Ingredients:
-* 1 x Bopla Bocube 96026334 (271 x 170 x 90mm) [They were chosen for the following reasons: Easy to open (only a flat-head screwdriver required to prise open two clips on top of the box), Perspex lid option available, allowing users to view electronics inside the box. IP66/68 rated, meaning it is resistant to full submersion of up to 1.5m of water for up to 30 minutes.]
+* 1 x Bopla Bocube 96026334 (271 x 170 x 90mm) [They were chosen for the following reasons: Easy to open (only a flat-head screwdriver required to prise open two clips on top of the box), Perspex lid option available, allowing users to view electronics inside the box. IP66/68 rated, meaning it is resistant to full submersion of up to 1.5m of water for up to 30 minutes]
 * 1 x Index Marine DR1 (replacing the screws with M4x16 cap head bolts, nuts and washers) - holds multiple cables, serving the temperature sensor, air pollution sensor and turbidity sensor.
 * 1 x Index Marine DG20 (replacing the screws with M4x16 cap head bolts, nuts and washers) - holds a single cable, serving the hydrophone which doesn't fit through the DR1 glands.
 * 2 x Eye plates (6mm) e.g. https://www.gsproducts.co.uk/stainless-steel-round-deck-eye-plate-threaded-stud/
+* 1 piece of 3mm ply, you will need a piece about 162 x 234mm e.g. https://www.etsy.com/uk/listing/805698382/3-mm-a4-birch-plywood-sheets-for-craft?ref=yr_purchases
 
 ### Fitting the side attachments
 
@@ -71,3 +72,8 @@ The round gland (DG20) is for the hydrophone and is fitted on the opposite long 
 9. Attach the rubber gland and metal gasket to the plastic layer of the gland on the box with the screws provided.
 
 [PHOTO]
+
+**Wood insert**
+
+We use a simple wood insert in the box to keep everything in position - this is not essential but it does help avoid short circuits etc.
+
