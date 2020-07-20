@@ -1,11 +1,13 @@
 These instructions cover the main waterproof electronics box. You will need to have all your sensors ready to go before doing this step.
 
 Ingredients:
-* 1 x Bopla Bocube 96026334 (271 x 170 x 90mm) [They were chosen for the following reasons: Easy to open (only a flat-head screwdriver required to prise open two clips on top of the box), Perspex lid option available, allowing users to view electronics inside the box. IP66/68 rated, meaning it is resistant to full submersion of up to 1.5m of water for up to 30 minutes]
-* 1 x Index Marine DR1 (replacing the screws with M4x16 cap head bolts, nuts and washers) - holds multiple cables, serving the temperature sensor, air pollution sensor and turbidity sensor.
-* 1 x Index Marine DG20 (replacing the screws with M4x16 cap head bolts, nuts and washers) - holds a single cable, serving the hydrophone which doesn't fit through the DR1 glands.
-* 2 x Eye plates (6mm) e.g. https://www.gsproducts.co.uk/stainless-steel-round-deck-eye-plate-threaded-stud/
-* 1 piece of 3mm ply, you will need a piece about 162 x 234mm e.g. https://www.etsy.com/uk/listing/805698382/3-mm-a4-birch-plywood-sheets-for-craft?ref=yr_purchases
+* 1 x Bopla Bocube 96026334 (271 x 170 x 90mm) [They were chosen for the following reasons: Easy to open (only a flat-head screwdriver required to prise open two clips on top of the box), Perspex lid option available, allowing users to view electronics inside the box. IP66/68 rated, meaning it is resistant to full submersion of up to 1.5m of water for up to 30 minutes] https://uk.rs-online.com/web/p/general-purpose-enclosures/7739676/ £47.54
+* 1 x Index Marine DR1 (replacing the screws with M4x16 cap head bolts, nuts and washers) - holds multiple cables, serving the temperature sensor, air pollution sensor and turbidity sensor. https://www.indexmarine.com/product/dr1_waterproof_multi_cable_gland/ £36.35
+* 1 x Index Marine DG20 (steel, replacing the screws with M4x16 cap head bolts, nuts and washers) - holds a single cable, serving the hydrophone which doesn't fit through the DR1 glands. https://www.indexmarine.com/product/dg20_waterproof_cable_gland/ £39.91
+* Replacement M4x16 bolts e.g. https://www.tcfixings.co.uk/main/product/productinfo/7820/M4x16-A4-Socket-Countersunk-Screw-DIN-7991/1 £12.60 for 100, nuts e.g. https://www.tcfixings.co.uk/main/product/productinfo/2363/1/1 £11.10 for 1000, washers e.g. https://www.tcfixings.co.uk/main/product/productinfo/7426/1/1 £2.40 for 100 (you only need 7 so might want to look in a chandlery or DIY shop - they are strangely hard to find online) 
+* 2 x Eye plates (6mm) e.g. https://www.gsproducts.co.uk/stainless-steel-round-deck-eye-plate-threaded-stud/ £1.49 each
+* 1 piece of 3mm ply, you will need a piece about 162 x 234mm e.g. https://www.etsy.com/uk/listing/805698382/3-mm-a4-birch-plywood-sheets-for-craft?ref=yr_purchases £3.95
+* offcuts of wood to prop up your ply sheet in the box
 
 ### Fitting the side attachments
 
