@@ -77,3 +77,5 @@ We use a simple wood insert in the box to keep everything in position - this is 
 ![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/wood.png)
 
 2. Cut some scrap wood pieces to about 30mm long (ideally a 10mm square baton cut to this length) - you will need 3 of these, and they can be glued to the points marked by green dots above.
+
+3. If you happen to have one, place a bag of silica gel under the wood, this will absorb any condensation.
