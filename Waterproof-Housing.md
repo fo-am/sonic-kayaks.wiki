@@ -41,13 +41,9 @@ The gland comes with ~4 mm screws for fitting to a surface. However, as the box 
 
 5. Drill 3 evenly spaced holes through the centre gap where the cables will pass through - drill through both the foam layer and the box itself - use a 4mm drill bit for these. These three holes are for the temperature, turbidity, and air quality sensors. If you are not using all 3 sensors, don't drill all 3 holes!
 
-[PHOTO OF HOLE SPACING & LOCATION ON BOX]
-
 6. Freeze gland rubber for a few hours before drilling, it makes it a lot easier to drill. Mark 3 points on the rubber in the same positions as you have drilled through the box - this is where you will drill. Ensure that holes in gland are > 8 mm from shroud edge, > 6 mm from another hole and no more than 1 mm bigger than the diameter of the cable - we used a 5mm drill bit. When drilling its easiest to clamp the gland down onto some scrap wood and drill through, or have someone hold the rubber and move it up and down the spinning drill bit. Drilling through rubber takes time and it will take several passes to create a hole of the desired size.
 
 7. Feed the cables through the metal part of the gland, such that the sensors will end up on the outside of the gland, then you need to get the cables through the rubber part - this is a two person job. One person should push the end of some needle nose pliers through one of the holes in the rubber, as far as you can manage, then prise them open such that the hole in the rubber is made wider - the other person should feed the cable into the hole in the rubber, between the needle nose pliers. Once the cable has gone through the rubber, the pliers can be used to grasp the cable and pull it through further. You can then pull the cable through the rubber as much as you need to - make sure there is enough usable cable inside the box for it to be wired up. This needs to be repeated for each of the 3 sensors, with the air quality sensor on the right, the turbidity sensor in the middle, and the temperature sensor on the left.
-
-[PHOTO OF PLIERS]
 
 8. Attach the rubber gland to the box with the metal gasket, using the screws provided.
 
@@ -73,12 +69,11 @@ The round gland (DG20) is for the hydrophone and is fitted on the opposite long 
 
 9. Attach the rubber gland and metal gasket to the plastic layer of the gland on the box with the screws provided.
 
-[PHOTO]
-
 **Wood insert**
 
 We use a simple wood insert in the box to keep everything in position - this is not essential but it does help avoid short circuits etc.
 
-Cut the ply to the shape below (the png is in mm) - this can be done using a laser cutter, or bandsaw.
+1. Cut the ply to the shape below (the png is in mm) - this can be done using a laser cutter, or bandsaw.
 ![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/wood.png)
 
+2. Cut some scrap wood pieces to about 30mm long (ideally a 10mm square baton cut to this length) - you will need 3 of these, and they can be glued to the points marked by green dots above.
