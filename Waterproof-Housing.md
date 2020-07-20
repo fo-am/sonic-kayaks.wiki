@@ -79,3 +79,6 @@ The round gland (DG20) is for the hydrophone and is fitted on the opposite long 
 
 We use a simple wood insert in the box to keep everything in position - this is not essential but it does help avoid short circuits etc.
 
+Cut the ply to the shape below (the png is in mm) - this can be done using a laser cutter, or bandsaw.
+![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/wood.png)
+
