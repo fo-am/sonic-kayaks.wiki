@@ -8,8 +8,6 @@ Todo before ACTION test:
 * check sound quality on hydrophone recording
 
 Docs todo
-* update hydrophone documentation
-* update speaker documentation
 * software diagram
 
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/full-wiring-action.png)
