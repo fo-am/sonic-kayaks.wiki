@@ -1,7 +1,6 @@
 ### Table of Contents
 
 - Specific Guides
-    - [Bluetooth on Raspberry Pi](https://github.com/fo-am/sonic-kayaks/wiki/Configuring-Bluetooth-on-the-Raspberry-Pi)
     - [Resizing-an-sdcard-image](https://github.com/fo-am/sonic-kayaks/wiki/Resizing-an-sdcard-image-to-fit)
 - [Hardware](https://github.com/nebogeo/sonic-kayaks/wiki/Hardware)
     - [Sensors](https://github.com/fo-am/sonic-kayaks/wiki/Sensors)
@@ -11,6 +10,7 @@
         - [Turbidity](https://github.com/fo-am/sonic-kayaks/wiki/Turbidity)
         - [Air Particulate Matter](https://github.com/fo-am/sonic-kayaks/wiki/Air-Particulate-Matter)
     - [Sensor Interface](http://github.com/fo-am/sonic-kayaks/wiki/Sensor-Interface)
+    - [Bluetooth Speaker](https://github.com/fo-am/sonic-kayaks/wiki/Bluetooth-Speaker)
     - [Waterproof Housing](https://github.com/fo-am/sonic-kayaks/wiki/Waterproof-Housing)
     - [Straps](https://github.com/fo-am/sonic-kayaks/wiki/Straps)
     - [Raspberry Pi](https://github.com/fo-am/sonic-kayaks/wiki/Raspberry-Pi)
