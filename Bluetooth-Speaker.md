@@ -1,3 +1,13 @@
+** Tools required
+
+* Linux laptop or something you can run SSH on to run commands and edit files on the Raspberry Pi.
+
+** Ingredients
+
+* [Ultimate Ears Megaboom 3 bluetooth speaker](https://www.ultimateears.com/en-gb/wireless-speakers/megaboom-3.html) [£140]
+
+** Instructions
+
 A waterproof Bluetooth speaker is used with the sonic kayaks system. This means that fewer cables need to be used - ultimately reducing the risk of tangling and water ingress. To enable sounds to be transmitted over a Bluetooth connection, the speaker needs to be paired with and connected to the Raspberry Pi. A few bits of software configurations are also required:
 
 1) Ensure that speaker firmware is up to date. For the Wonderboom speaker currently used, this involved connecting the speaker to a phone running the Ultimate Ears App. 
@@ -11,11 +21,5 @@ A waterproof Bluetooth speaker is used with the sonic kayaks system. This means 
 9) Ensure that the address of the bluetooth speaker (as seen in `bluetoothctl`) is stated on line 5.
 10) Now navigate to `app-kayak/audio_restarter/start_jack.sh` and open for editing.
 11) Repeat step 9.     
-
-# Device IDs
-
-* Fugoo: C4:59:76:05:87:C5
-* Megaboom 1: C0:28:8D:F7:56:CA
-* Megaboom 2: EC:81:93:2A:F7:73
 
 
