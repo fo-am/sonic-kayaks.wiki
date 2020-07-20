@@ -7,7 +7,8 @@ Ingredients:
 * Replacement M4x16 bolts e.g. https://www.tcfixings.co.uk/main/product/productinfo/7820/M4x16-A4-Socket-Countersunk-Screw-DIN-7991/1 £12.60 for 100, nuts e.g. https://www.tcfixings.co.uk/main/product/productinfo/2363/1/1 £11.10 for 1000, washers e.g. https://www.tcfixings.co.uk/main/product/productinfo/7426/1/1 £2.40 for 100 (you only need 7 so might want to look in a chandlery or DIY shop - they are strangely hard to find online) 
 * 2 x Eye plates (6mm) e.g. https://www.gsproducts.co.uk/stainless-steel-round-deck-eye-plate-threaded-stud/ £1.49 each
 * 1 piece of 3mm ply, you will need a piece about 162 x 234mm e.g. https://www.etsy.com/uk/listing/805698382/3-mm-a4-birch-plywood-sheets-for-craft?ref=yr_purchases £3.95
-* offcuts of wood to prop up your ply sheet in the box
+* offcuts of wood to prop up your ply sheet in the box, ideally 10mm square baton, and about a 90mm length of it.
+* a small bag of silica gel if you have one - the sort that is packed in electronics or shoe boxes.
 
 ### Fitting the side attachments
 
