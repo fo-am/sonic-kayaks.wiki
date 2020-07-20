@@ -51,3 +51,11 @@ Please note that the wiki is currently under development as we add new sensors t
 | Air Particulate "nostrils" housing | Air Particulate Sensor | Custom 3D printed housing (Shapeways)    | 1 | £91.54                     |
 | PMS7003 sensor                | Air Particulate Sensor |                           | 1                     | £24.26                     |
 | Adapter for air sensor        | Air Particulate Sensor |                           | 1                     | £2.02                      |
+| Ultimate Ears Megaboom 3 bluetooth speaker | Speaker |                             | 1                     | £140.00                    |
+| DolphinEar DE-PRO balanced hydrophone | Hydrophone   |                             | 1                     | £280.00                    |                   
+| Tascam iXZ Pre-amp            | Hydrophone |                                       | 1                     | £49.99                     |
+| USB sound card                | Hydrophone |                                       | 1                     | £10.99                     |
+| Small cable ties              | Hydrophone |                                       | 100                   | £0.76                      |
+| Small fishing weight          | Hydrophone |                                       | 1                     | £0.55                      |
+
+
