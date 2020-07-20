@@ -7,6 +7,7 @@ Todo before ACTION test:
 * check sound quality on hydrophone recording
 * check sensor data log - 50/50 pm/turbid, 10 second intervals, is that a PITA???
 * update hydrophone documentation
+* update speaker documentation
 * software diagram
 * add i2c error sound
 
