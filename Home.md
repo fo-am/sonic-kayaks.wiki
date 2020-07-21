@@ -1,8 +1,10 @@
 This wiki documents the hardware and software used in the current Sonic Kayaks setup.
 
 Todo before ACTION test:
+* check SK1 turbidity connection
 * run test in water and check data
 * backup sdcards
+* connect wifi to phone adhoc 
 * check sound quality on hydrophone recording
 
 Docs todo
@@ -38,7 +40,7 @@ Please note that the wiki is currently under development as we add new sensors t
 | Nylon webbing (not tubular)   | Turbidity Sensor | 2.5cm wide                      | 32cm                  | £0.72                      |
 | Velcro (both fluffy and hooked sides) | Turbidity Sensor | 2.5cm wide              | 2m long               | £3.32                      |
 | Wood dowel                    | Turbidity Sensor | 6mm diameter                    | 185cm long            | £1.49                      | 
-| Polyester thread              | Turbidity Sensor | Recycled.                       | 1                     | £1.95                      | 
+| Polyester thread              | Turbidity Sensor | Recycled                        | 1                     | £1.95                      | 
 | Black Sugru                   | Turbidity Sensor |                                 | Pack of 3             | £7.99                      |
 | Silicone sealant              | Turbidity Sensor | Transparent                     | 1 tube                | £10.00                     | 
 | Small cable ties              | Turbidity Sensor | If you're using plumbing pipe instead of the 3D printed tube | 100 | ??              |
@@ -59,5 +61,11 @@ Please note that the wiki is currently under development as we add new sensors t
 | Index Marine DG20 gland       | Housing    |                                       | 1                     | £39.91                     |
 | M4x16 nuts, bolts, washers    | Housing    |                                       | 7                     | £26.10 (max)               |
 | Eye plates                    | Housing    | 6mm                                   | 2                     | £2.98                      |
-| Ublox NEO-M8N GPS             | GPS        |                                       | 1                     | £34.99                     |
+| Ublox NEO-M8N GPS ??          | GPS        |                                       | 1                     | £34.99                     |
+| Nylon webbing                 | Straps     | 25mm wide, 2m                         | 1                     | £2.00                      |
+| Metal D-rings                 | Straps     | 25mm                                  | 6                     | £5.10                      |
+| Carbine hooks                 | Straps     | 40-60mm                               | 6                     | £15.00                     |
+| Tension locks                 | Straps     | 25mm                                  | 3                     | £2.25                      |
+
+
 
