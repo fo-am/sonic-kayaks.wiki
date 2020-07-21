@@ -1,10 +1,8 @@
 This wiki documents the hardware and software used in the current Sonic Kayaks setup.
 
 Todo before ACTION test:
-* check SK1 turbidity connection
 * run test in water and check data
 * backup sdcards
-* connect wifi to phone adhoc 
 * check sound quality on hydrophone recording
 
 Docs todo
