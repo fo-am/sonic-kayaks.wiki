@@ -1,9 +1,26 @@
 Global Positioning System (GPS) data is a vital component of the data collected with the sonic kayak. Latitudes and longitudes allow us to position data captured with the other sensors in space. 
 
-### Hardware
-Currently, the Sonic Kayaks setup uses a [UBLOX NEO-M8N GPS+Compass](https://www.unmannedtechshop.co.uk/product/ublox-neo-m8n-gps-with-compass/) (designed for use with Pixhawk autopilots - with Hirose connectors). 
+We are currently using two types of GPS system for the sonic kayaks. 
 
-_Previously, a BU-353S4 USB powered GPS module was used to collect location data._
+# Simple USB GPS
+
+## Ingredients
+
+* GlobalSat BU-353S4 based USB GPS [£39.99]
+
+## Instructions
+
+Plug in to one of the USB ports on the Pi - that's it. Simple to install, this GPS has proved reliable for the Kayaks and Sonic Bikes project beforehand. However, it only uses US satellites which limits its precision.
+
+# High quality GPS 
+
+## Ingredients
+
+* [UBLOX NEO-M8N GPS+Compass](https://www.unmannedtechshop.co.uk/product/ublox-neo-m8n-gps-with-compass/) [£59.90]
+
+## Instructions
+
+This GPS is designed for use with Pixhawk autopilots - with Hirose connectors. The feature which is most useful is that it is possible to switch on access to different countries GPS systems, meaning we can combine data from more satellites to obtain more accurate fixes (see below).  
 
 #### Modifying connectors
 
