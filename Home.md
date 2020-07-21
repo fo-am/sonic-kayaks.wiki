@@ -9,6 +9,7 @@ Todo before ACTION test:
 
 Docs todo
 * software diagram
+* Raspberry Pi image online
 
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/full-wiring-action.png)
 
@@ -66,6 +67,10 @@ Please note that the wiki is currently under development as we add new sensors t
 | Metal D-rings                 | Straps     | 25mm                                  | 6                     | £5.10                      |
 | Carbine hooks                 | Straps     | 40-60mm                               | 6                     | £15.00                     |
 | Tension locks                 | Straps     | 25mm                                  | 3                     | £2.25                      |
+| Raspberry Pi                  | Common     | Model 3B (newer models are too energy intensive | 1           | £32.00                     |
+| SDCard                        | Common     | 16Gb                                  | 1                     | £7.00                      |
+| USB stick                     | Common     | 32Gb (for storing sensor data)        | 1                     | £4.97                      |
+
 
 
 
