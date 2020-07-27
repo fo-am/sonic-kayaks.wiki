@@ -1,11 +1,7 @@
 This wiki documents the hardware and software used in the current Sonic Kayaks setup.
 
 Todo before ACTION test:
-* check SK1 turbidity connection
-* run test in water and check data
 * backup sdcards
-* connect wifi to phone adhoc 
-* check sound quality on hydrophone recording
 
 Docs todo
 * software diagram
@@ -14,6 +10,23 @@ Docs todo
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/full-wiring-action.png)
 
 Please note that the wiki is currently under development as we add new sensors to the system - we will be working on it most days in June/July 2020, so you can expect to find some sections incomplete.
+
+# Tools required
+
+* Crimp tool
+* Soldering iron and solder
+* Heat gun (if possible, use soldering iron carefully if not)
+* Liquid electrical tape
+* Sewing machine
+* Wire cutters/stripper
+* Strip board track cutting tool (or small drill bit)
+* Heavy duty knife for trimming the strip board
+* Multimeter for testing
+* Clear nail varnish
+* Misc drills for waterproof glands and wood frame
+* Saw for wood frame
+* Linux laptop or something you can run SSH on to run commands and edit files on the Raspberry Pi, and write sdcards with.
+* USB cable for programming the Arduino
 
 # Complete Bill of Materials
 
