@@ -13,18 +13,21 @@ Please note that the wiki is currently under development as we add new sensors t
 
 # Tools required
 
-* Crimp tool
-* Soldering iron and solder
-* Heat gun (if possible, use soldering iron carefully if not)
-* Liquid electrical tape
-* Sewing machine
-* Wire cutters/stripper
-* Strip board track cutting tool (or small drill bit)
-* Heavy duty knife for trimming the strip board
-* Multimeter for testing
-* Clear nail varnish
-* Misc drills for waterproof glands and wood frame
-* Saw for wood frame
+* Crimp tool [£30]
+* Soldering iron and solder [£20-£150]
+* Heat gun (if possible, use soldering iron carefully if not) [£30]
+* Liquid electrical tape [£13.00]
+* Sewing machine [£200]
+* Wire cutters/stripper [£20]
+* Strip board track cutting tool (or small drill bit) [£5]
+* Heavy duty knife for trimming the strip board [£2]
+* Multimeter for testing [£30]
+* Clear nail varnish [£2]
+* Misc drills for waterproof glands and wood frame [£5]
+* Jigsaw for wood frame [£30]
+
+Tools for writing sdcards and setting up the software:
+
 * Linux laptop or something you can run SSH on to run commands and edit files on the Raspberry Pi, and write sdcards with.
 * USB cable for programming the Arduino
 
