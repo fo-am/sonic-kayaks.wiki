@@ -60,7 +60,7 @@ Tools for writing sdcards and setting up the software:
 | Polyester thread              | Turbidity Sensor | Recycled                        | 1                     | £1.95                      | 
 | Black Sugru                   | Turbidity Sensor |                                 | Pack of 3             | £7.99                      |
 | Silicone sealant              | Turbidity Sensor | Transparent                     | 1 tube                | £10.00                     | 
-| Small cable ties              | Turbidity Sensor | If you're using plumbing pipe instead of the 3D printed tube | 100 | ??              |
+| Small cable ties              | Turbidity Sensor | If you're using plumbing pipe instead of the 3D printed tube | 100 | included elsewhere              |
 | Turbidity tube                | Turbidity Sensor | Plumbing pipe version           | 1                     | £2.00                      |
 | Turbidity tube                | Turbidity Sensor | Custom 3D printed version with end caps (Shapeways) | 1 | £212.00                    |
 | Air Particulate "nostrils" housing | Air Particulate Sensor | Custom 3D printed housing (Shapeways)    | 1 | £91.54                     |
