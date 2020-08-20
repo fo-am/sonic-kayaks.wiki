@@ -1,9 +1,6 @@
 This wiki documents the hardware and software used in the current Sonic Kayaks setup.
 
-Todo before ACTION test:
-* backup sdcards
-
-Docs todo
+Docs todo:
 * software diagram
 * Raspberry Pi image online
 
