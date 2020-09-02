@@ -83,6 +83,7 @@ Tools for writing sdcards and setting up the software:
 | Raspberry Pi                  | Common     | Model 3B (newer models are too energy intensive | 1           | £32.00                     |
 | SDCard                        | Common     | 16Gb                                  | 1                     | £7.00                      |
 | USB stick                     | Common     | 32Gb (for storing sensor data)        | 1                     | £4.97                      |
+| USB battery                   | Common     | Anker "Astro E1" 5200mAh              | 1                     | £13.99                     |
 
 
 
