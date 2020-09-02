@@ -68,9 +68,9 @@ The cost of this will vary hugely - from ~£2 if you are using plumbing pipe to 
 * Tubular nylon webbing, 2.5cm wide, 3m long (e.g. https://www.profabrics.co.uk/products/tubular-webbing-25mm?variant=5940866755) [£1.95]
 * Nylon webbing (not tubular), 2.5cm wide, 32cm long (e.g. https://www.profabrics.co.uk/products/tubular-webbing-25mm?variant=5940866755) [72p]
 * Velcro (both fluffy and hooked sides), 2.5cm wide, 2m long (e.g. https://www.profabrics.co.uk/products/sew-on-velcro-25mm?variant=5940923267) [£3.32]
-* Wood dowel, 6mm diameter, 185cm long (e.g. https://www.wickes.co.uk/Wickes-Light-Hardwood-Dowel-Moulding---6mm-x-6mm-x-2-4m/p/121224) [£1.49]
+* Wood dowel, 9mm diameter, 185cm long (e.g. https://www.wickes.co.uk/Wickes-Light-Hardwood-Dowel-Moulding---9mm-x-9mm-x-2-4m/p/121225) [£2.88]
 * Polyester thread, e.g [this](https://www.etsy.com/uk/listing/779664540/gutermann-sew-all-eco-thread-rpet-100m?ref=yr_purchases) which is recycled. [£1.95]
-TOTAL APPROX COST: £9.43
+TOTAL APPROX COST: £10.82
 
 ## Instructions
 1. Cut an 80cm length of tubular webbing, a 30cm length of the hooked side of velcro, and an 8cm length of the fluffy side of velcro. Use a match to melt the ends of the tubular webbing so it doesn't fray. Place the pieces on top of each other such that the fluffy velcro piece is on top (with the fluff upwards), the tubular webbing is in the middle, and the hooked velcro is on the bottom (with the hooks upwards). The alignment of the pieces is shown below. Stitch the three pieces together strongly (3 times along each edge) - this is a thick piece so it can help to tack them together first, and you'll probably need a modern sewing machine to get through it. Repeat this 2 more times so you end up with 3 pieces of webbing with velcro attached to each - these are the main straps that go around the turbidity sensor tube, and the velcro secures the straps to the tube.
