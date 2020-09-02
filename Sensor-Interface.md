@@ -25,6 +25,7 @@ We decided to use strip board to construct the sensor interface rather than desi
 * 1 10KΩ resistor (£2.37 for 230 piece resistor kit)
 * 1 4.7KΩ resistor
 * 2 100Ω resistors
+* 2 100nF ceramic capacitors
 * 2 15 way header sockets (£0.68)
 * 3 4 way header pins (£0.32 for 36 way strip)
 * 1 3 way header pins
