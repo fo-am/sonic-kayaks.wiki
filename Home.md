@@ -53,7 +53,7 @@ Tools for writing sdcards and setting up the software:
 | Tubular nylon webbing         | Turbidity Sensor | 2.5cm wide                      | 3m                    | £1.95                      |
 | Nylon webbing (not tubular)   | Turbidity Sensor | 2.5cm wide                      | 32cm                  | £0.72                      |
 | Velcro (both fluffy and hooked sides) | Turbidity Sensor | 2.5cm wide              | 2m long               | £3.32                      |
-| Wood dowel                    | Turbidity Sensor | 6mm diameter                    | 185cm long            | £1.49                      | 
+| Wood dowel                    | Turbidity Sensor | 8mm diameter                    | 185cm long            | £2.88                      | 
 | Polyester thread              | Turbidity Sensor | Recycled                        | 1                     | £1.95                      | 
 | Black Sugru                   | Turbidity Sensor |                                 | Pack of 3             | £7.99                      |
 | Silicone sealant              | Turbidity Sensor | Transparent                     | 1 tube                | £10.00                     | 
