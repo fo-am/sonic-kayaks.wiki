@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/airpm.png)
 
 ## Ingredients
-* Custom 3D printed housing (https://github.com/fo-am/sonic-kayaks/blob/master/hardware/3dp/pm-box.stl) [£91.54 via Shapeways printed in natural white versatile plastic, or cheaper if you print it yourself]
+* Custom 3D printed housing (https://github.com/fo-am/sonic-kayaks/blob/master/hardware/3dp/pm-box.stl for laser sintering with narrower nostrils or https://github.com/fo-am/sonic-kayaks/blob/master/hardware/3dp/pm-box-home-print.stl for normal extrusion printing and wider nostrils) [£91.54 via Shapeways printed in natural white versatile plastic, or max £5 if you print it yourself]
 * PMS7003 sensor (https://kamami.pl/en/gas-sensors/564008-plantower-pms7003-laser-dust-sensor.html?search_query=plantower&results=2) [£24.26]
 * Adapter for air sensor (https://kamami.pl/en/other-connectors/564553-adapter-from-127mm-pitch-to-254mm-for-pms7003.html) [£2.02]
 * Offcut of the fuzzy bit of velcro (~4cm long, you'll have some left over from making the straps)
