@@ -2,8 +2,12 @@ This wiki documents the hardware and software used in the current Sonic Kayaks s
 
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/full-wiring-action.png)
 
-Please note that the wiki is currently under development as we add new sensors to the system - we will be working on it most days in June/July 2020, so you can expect to find some sections incomplete.
+# File downloads
 
+* [Complete setup on a Raspberry Pi image](http://testing.fo.am/data/sonic-kayaks/kayak-action-2-sk1.img.gz). Burn this to an sdcard (16Mb or more) [see documentation here](https://www.raspberrypi.org/documentation/installation/installing-images/) on how to do this on various operating systems.
+
+* [USB stick files](http://testing.fo.am/data/sonic-kayaks/sonickayak-action-release.zip) unzip this in the root of your USB stick. This is used to store all the sensor and GPS data (inside sonickayak/logs/) as well as the samples and pure data audio scripts - these are stored here so they are easier to tweak than if they were on the sdcard.
+  
 # Tools required
 
 * Crimp tool [£30]
@@ -24,12 +28,6 @@ Tools for writing sdcards and setting up the software:
 * Linux laptop or something you can run SSH on to run commands and edit files on the Raspberry Pi, and write sdcards with.
 * USB cable for programming the Arduino
 
-File downloads
-
-* [Complete setup on a Raspberry Pi image](http://testing.fo.am/data/sonic-kayaks/kayak-action-2-sk1.img.gz). Burn this to an sdcard (16Mb or more) [see documentation here](https://www.raspberrypi.org/documentation/installation/installing-images/) on how to do this on various operating systems.
-
-* [USB stick files](http://testing.fo.am/data/sonic-kayaks/sonickayak-action-release.zip) unzip this in the root of your USB stick. This is used to store all the sensor and GPS data (inside sonickayak/logs/) as well as the samples and pure data audio scripts - these are stored here so they are easier to tweak than if they were on the sdcard.
-  
 # Complete Bill of Materials
 
 | Item                          | Part       | Notes                                 | Quantity              | Total Cost                 |
