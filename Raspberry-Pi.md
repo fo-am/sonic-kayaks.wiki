@@ -6,6 +6,8 @@ The Sonic Kayaks system has been run successfully on both RPi 2 + 3.
 
 ![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/software.png)
 
+The system is a mix of different scripts communicating mostly over [OSC network messages](https://en.wikipedia.org/wiki/Open_Sound_Control). This allows parts of the system to be restarted and shut down (such as the audio or GPS subsystems) easily to allow hotplugging of devices, or cope with bluetooth range problems. This means that the system will always be recording sensor data from the devices that are working.
+
 # Creating images of Sonic Kayak software system
 
 Backups of the micro SD cards used with the Raspberry Pi can be made with native Linux tools. This can be done on a regular basis as a way of keeping track of the software configurations on the Raspberry Pi. It is especially useful during hardware development.  
