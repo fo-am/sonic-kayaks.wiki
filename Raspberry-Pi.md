@@ -2,7 +2,11 @@
 
 The Sonic Kayaks system has been run successfully on both RPi 2 + 3. 
 
-### Creating images of Sonic Kayak software system
+# Software setup
+
+![](https://github.com/fo-am/sonic-kayaks/raw/master/hardware/software.png)
+
+# Creating images of Sonic Kayak software system
 
 Backups of the micro SD cards used with the Raspberry Pi can be made with native Linux tools. This can be done on a regular basis as a way of keeping track of the software configurations on the Raspberry Pi. It is especially useful during hardware development.  
 
