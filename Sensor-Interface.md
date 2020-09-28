@@ -56,6 +56,9 @@ When done it should look something like this:
 
 5. Check with the multimeter that there are no solder "bridges" between tracks etc. The more testing you can do saves so much time later on.
 
+For completeness, this is the circuit schematic for the PCB:
+![](https://raw.githubusercontent.com/fo-am/sonic-kayaks/master/hardware/kicad/turbid-pm/turbid-pm.svg.png)
+
 7. While still disconnected, plug in the Arduino to your computer and program it using the [Arduino IDE](https://www.arduino.cc/en/main/software) (it might work with the web version, I haven't tried that) with [this sketch](https://github.com/fo-am/sonic-kayaks/tree/master/hardware/firmware/turbid_pm). It's probably easiest to download the whole repo and load it from there. 
 
 6. Disconnect the Arduino and plug it into it's sockets (these means you can remove it and use it for other projects). Check it works by plugging it in via USB again. The LED should flash 10 times to indicate that it is happy - you don't need to plug in any of the other sensors to run this check.
