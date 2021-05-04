@@ -19,6 +19,7 @@
 - [Software](https://github.com/fo-am/sonic-kayaks/wiki/Software)
     - [GPS Driver](https://github.com/fo-am/sonic-kayaks/wiki/GPS-Driver)
     - [Thermometer Driver](https://github.com/nebogeo/sonic-kayaks/wiki/Thermometer-Driver)
+    - [Data formats](https://github.com/nebogeo/sonic-kayaks/wiki/Data-Formats)
     - [Sound map construction](https://github.com/fo-am/sonic-kayaks/wiki/Sound-map-construction)
     - [Mapping](https://github.com/fo-am/sonic-kayaks/wiki/Mapping)
         - [gps_geojson_creator.py](https://github.com/fo-am/sonic-kayaks/wiki/gps_geojson_creator.py)
