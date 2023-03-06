@@ -4,7 +4,7 @@ This wiki documents the hardware and software used in the current Sonic Kayaks s
 
 # File downloads
 
-* [~~Complete setup on a Raspberry Pi image~~](http://testing.fo.am/data/sonic-kayaks/kayak-action-2-sk1.img.gz). [email kernow@fo.am for a link] Burn this to an sdcard (16Mb or more) [see documentation here](https://www.raspberrypi.org/documentation/installation/installing-images/) on how to do this on various operating systems. You can also install the system via this Git repo on a clean Raspbian OS.
+* ~~Complete setup on a Raspberry Pi image~~. [email contact@thentrythis.org for a link] Burn this to an sdcard (16Mb or more) [see documentation here](https://www.raspberrypi.org/documentation/installation/installing-images/) on how to do this on various operating systems. You can also install the system via this Git repo on a clean Raspbian OS.
 
 * [USB stick files](http://testing.fo.am/data/sonic-kayaks/sonickayak-action-release.zip) unzip this in the root of your USB stick. This is used to store all the sensor and GPS data (inside sonickayak/logs/) as well as the samples and pure data audio scripts - these are stored here so they are easier to tweak than if they were on the sdcard.
   
